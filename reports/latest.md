@@ -1,100 +1,110 @@
-**📈 NSE swing setups for Fri 11 Dec 2026**
-Prices up to the close of 2026-12-10
-Market: 🟢 **Bullish**. Nifty 50 25,719 (-0.94%), RSI 60
-India VIX: 14.5 (+0.5%), normal
+**📈 NSE swing setups for Tue 15 Dec 2026**
+Prices up to the close of 2026-12-14
+Market: 🟢 **Bullish**. Nifty 50 25,932 (+0.04%), RSI 63
+India VIX: 15.0 (+0.8%), normal
 _Not available today: Google News, NSE filings, NSE results calendar. News checks are incomplete._
 
 **Updates on earlier picks**
-⌛ HONASA: time limit reached, closed at ₹552.35 (+5.20%)
-🎯 ETERNAL: Target 1 ₹407.10 reached. Book half, move stop to entry.
-⚪ AXISBANK: never crossed entry ₹1,465.65, idea cancelled
-🟢 PETRONET: entry triggered at ₹345.70 (2026-12-09)
-⚪ MBAPL: never crossed entry ₹200.40, idea cancelled
-⚪ AEGISVOPAK: never crossed entry ₹318.55, idea cancelled
-⚪ RBLBANK: never crossed entry ₹426.80, idea cancelled
-🟢 MAHABANK: entry triggered at ₹106.80 (2026-12-10)
-🟢 NYKAA: entry triggered at ₹383.70 (2026-12-10)
-🟢 ENGINERSIN: entry triggered at ₹320.40 (2026-12-10)
-🟢 PNB: entry triggered at ₹154.55 (2026-12-10)
+⌛ EICHERMOT: time limit reached, closed at ₹8,301.00 (+2.63%)
+⌛ MEESHO: time limit reached, closed at ₹265.60 (+1.94%)
+⌛ PRESTIGE: time limit reached, closed at ₹1,795.00 (+7.77%)
+🛑 TFCILTD: stop-loss hit at ₹164.20 (-4.87%)
+🏆 NELCAST: Target 2 ₹205.30 reached (+20.76%)
+🛑 PERSISTENT: stop-loss hit at ₹6,187.20 (-4.28%)
+🟢 MOTILALOFS: entry triggered at ₹1,293.50 (2026-12-11)
+🛑 NYKAA: stop-loss hit at ₹368.00 (-4.09%)
+⚪ ZENTEC: never crossed entry ₹2,128.25, idea cancelled
+🟢 PPLPHARMA: entry triggered at ₹261.30 (2026-12-14)
+🛑 PNB: stop-loss hit at ₹147.95 (-4.27%)
+🟢 AEGISVOPAK: entry triggered at ₹316.30 (2026-12-11)
+🟢 CRAFTSMAN: entry triggered at ₹12,881.75 (2026-12-11)
+🟢 ATHERENERG: entry triggered at ₹2,053.60 (2026-12-14)
+🛑 KRISHANA: stop-loss hit at ₹239.90 (-4.71%)
+🟢 ROTO: entry triggered at ₹77.80 (2026-12-11)
+🟢 EIHOTEL: entry triggered at ₹369.75 (2026-12-14)
 
 _Sizes for capital ₹10,000, risk 2.0% per trade._
 
 **━━ Top 5 at any price (Nifty 500) ━━**
 
-**1. HAL** · Hindustan Aeronautics Ltd. · score 76/100 (news +5)
-   Buy above: **₹5,707.40** (last close ₹5,475.00)
-   Stop-loss: **₹5,497.20** (−3.7%)
-   Target 1: ₹6,127.80 · Target 2: ₹6,338.00
-   Size: skip: 1 share (₹5,707) is more than your ₹5,000 per-stock limit
-   Why: 1.8% below its 20-day high, volume 1.7x average, RSI 70, ADX 30
-   ✅ <a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ0RGT3AyUjAwQzNMQzFmaW1ZWl9NcFpxcmlrMzlFVnowYTFNYXNiSnVQNXlxc01TR0FKZGcwTi1IQnkxOG96aWdCZGpwM2hwZXdCZW5qUHh4aW9jQzJWQVNZSDhwNU1zZldCTXViRV9YNlRxMlBGeENSaGZjZkZGMzF4LWl4RVhVNlRQdVNKRFlvNEstdjdJTEtvek5sbmJJamF6RWswSUd2cERrYk9NNkdMd0Q1Z2Fnd01EdWNNNFdEUFE?oc=5">Hindustan Aeronautics wins Rs 650 crore order from Ministry of Defence for Coast Guard aircraft upgrades</a> (scanx.trade, 09 Dec)
-   ✅ <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNcUg0RnBwaGhkQnM3eG54VldPM3ZTRTNPNVFySUtQeEVMZHVJQ3hqY0xidW5WSmRRcXF5cnVwcVZPSHcxbzFGekh3dWRyLVUtVjIyYUt0bjhoYUdBV0FqZlFZQk1PSUUtMURrZ2JQTWtDeDZCSUppaU1ZSFN0U2d0am1Hamxyemplc3pyU1dNQTlzRE01dGRKb1llaUttNTdlNTRWVmF5NA?oc=5">Hindustan Aeronautics Signs ₹650 Crore EO/IR Upgrade Deal</a> (Multibagg AI, 09 Dec)
+**1. ANGELONE** · Angel One Ltd. · score 90/100
+   Buy above: **₹411.70** (last close ₹406.00)
+   Stop-loss: **₹389.00** (−5.5%)
+   Target 1: ₹457.10 · Target 2: ₹479.80
+   Size: 8 shares ≈ ₹3,294, max loss ≈ ₹182
+   Why: closed at a 20-day high, volume 2.0x average, RSI 75, ADX 49
+   📰 <a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdXlHWlY2ZTAwT3Z3Y3NpM2RwaDJUazRjTTJES2hpOEFuSzBsdXVaNzlpMFVVOW56WlRTV2lhT0t5VmthMmk5Z0JzUFNKb3pDS2hsSzZuWEJENkZJcUlzbXZVcWxYSm1nNHBtcnFBQzF3b3pWdEpocGxTUWN1UzM1cE9VYTdwTzIzQk93R3U2VnBUV0V4RkFFVXNIWUFUWFZIM1lKWmw4d3ZpWERUdUsza1pjYmNWMDJsX291RXdUWGQ3Z9IByAFBVV95cUxPd3VKeUROV1lFQlJ3X0hLalNGblpFS3lCTzJTblV3UHJsUER0Z1VrMGJHSjJxWHlQWWxJTnA3UWZsMzY0VDcta3o0QVB1eGk4cGdHa2IxSTJkTjRuSXBMNG5VbTVWNWRZQWRWa1FqOTlVd1hxcEprb0F6ODYwRHdWeFpjOEhVYWwxajlKMk9ScGpLOUlSTXBEXy1Qc2ctb3kzaTBkRlBfWjAybUl3ZWRuazZYaDcyMWtJeXJMOXg0cHJMMG9HQ1UtWQ?oc=5">Stock to buy today: Angel One (₹405.80) – BUY</a> (BusinessLine, 15 Dec)
+   📰 <a href="https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTEpPd0NxSlctUGxrcjVhX1JTSHBsVkdUZ0xOYTU5V25Ed3VWV2RTVlAtUlFIaWZ1T2ZybnpBaUc4QWktN1liQUVEUXIzcXJ2MHp0OFcweHFPUHNEajBzbUtiVzFXTUctTjQ1WHVaSTVZZzZXTWVmZXAtTkhRcDJxbUNBQWsxYzQ1V0x0Zld6Z1JLX2RMOEhfZDZKTlozdVA5WTNhbDlkQzRFZk40SFctbFdDaXREY3h6SGZhZmF2ZVgyenlFcWt5SS1jM19wZ2JqVVE5ZHRTYmtBQkRiNFdueThEc1BKNXg0WUHSAe8BQVVfeXFMTXJFZnBmYTlSa3ItVGFaajItTDZjSEJxTXdvOW5uWndpM0daTTE5ZUlTZUpDd1FoM19MRzdMcUU3cjFxZUxiTXhaVlFsZnVnM1VqSlBDaEtGdWU1eVBlTk9ZUmFkUjZLOHB6UzV1dzFINWhhMElqdS1mOGNIck5jWGszTUNHbmlqQnRSRlFNeDhtVDUzeXlZSXdOaG0tZWM3b3NuVEJvbEpmT1dIbG1LbG5kdmVLSXl4NE1EY2FnajJNOWd3Z281SXBMaXh1VXF6dHVyR0JxbnlQalZsdkk3bEVZUVg4MUxmYlJPLUVSWGc?oc=5">Angel One, Motilal, KFin rally up to 50% in Dec quarter; what charts say?</a> (Business Standard, 15 Dec)
 
-**2. RBLBANK** · RBL Bank Ltd. · score 67/100
-   Buy above: **₹424.35** (last close ₹412.45)
-   Stop-loss: **₹405.95** (−4.3%)
-   Target 1: ₹461.15 · Target 2: ₹479.55
-   Size: 10 shares ≈ ₹4,244, max loss ≈ ₹184
-   Why: 3.2% below its 20-day high, volume 2.4x average, RSI 63, ADX 28
-   📰 <a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUVlKMHZpVW0zNWpHSFQ1MmhFOXBGdXFOQ19IQ253aWlmMF9RUUpubkNsbENxWDk5YV9ZVVhPeXF1YjNnaGJZNUo3eWswVDVIZGg0QVZ4RWs3ZTZjeUgtUjZabTRaNVMtXzktT0hoMTBaS0drWFJfdExGcHEzMGpPR0EzRElCYlVBN2pKVE03UE9yd1YybTVLWmE2NTFCMVZ1eV9uaXBjd2xYbWg5d2RsMTVFeEtFMmZ5bnNVSmNOVks?oc=5">RBL Bank holds investor meet with Goldman Sachs Asset Management on Dec 10, 2026</a> (scanx.trade, 10 Dec)
-   📰 <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPc3JiTENORUtuc1RhUVBqTnFLa3QyYjhtcGExZ3FHbHlwRWtwRHlJN2UwT1ltRUxyTThRemExSEVZQVBaeUdJV1FENFV2YTJBNkp1cTRBNnFXa2xzb0lqQk1SbnJub0IxNXliVW9YVUlWeW1Sdmp5aUJWOEN4YjdnSExoNHZPcVhJVWdpTGxkcUJiR0FFbDhKcjRRS04tNTdXcWNvc3BXUld3MUdmS3RsckRfX1F1N3FCWGN6OUZ3?oc=5">RBL Bank RBLBANK Goldman Sachs Investor Meet Dec 2026</a> (Kalkine India, 10 Dec)
+**2. SUNPHARMA** · Sun Pharmaceutical Industries Ltd. · score 90/100
+   Buy above: **₹1,999.80** (last close ₹1,991.00)
+   Stop-loss: **₹1,936.10** (−3.2%)
+   Target 1: ₹2,127.20 · Target 2: ₹2,190.90
+   Size: 2 shares ≈ ₹4,000, max loss ≈ ₹127
+   Why: closed at a 20-day high, volume 2.6x average, RSI 66, ADX 35
+   📰 <a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0SFg1cUYzVVBWT19FYVBESDBQTkc1UmdzZkhjeDlFUkRZV0ZRYWpHc2hsQ20xdzhyZjBFY0pxRHZJckN2ckxJMUxfZ1JPdHR4R1l0TFJ6N1I3SHhm?oc=5">Sun Pharmaceutical Industries Limited (SUNPHARMA.NS) Stock Price, News, Quote & History</a> (Yahoo! Finance Canada, 14 Dec)
 
-**3. AEGISVOPAK** · Aegis Vopak Terminals Ltd. · score 66/100
-   Buy above: **₹316.30** (last close ₹313.60)
-   Stop-loss: **₹299.20** (−5.4%)
-   Target 1: ₹350.50 · Target 2: ₹367.60
-   Size: 11 shares ≈ ₹3,479, max loss ≈ ₹188
-   Why: 1.4% below its 20-day high, volume 1.3x average, RSI 71, ADX 36
+**3. ASTERDM** · Aster DM Quality Care Ltd. · score 89/100
+   Buy above: **₹834.55** (last close ₹825.75)
+   Stop-loss: **₹795.90** (−4.6%)
+   Target 1: ₹911.85 · Target 2: ₹950.50
+   Size: 5 shares ≈ ₹4,173, max loss ≈ ₹193
+   Why: closed at a 20-day high, volume 2.0x average, RSI 68, ADX 36
 
-**4. CRAFTSMAN** · Craftsman Automation Ltd. · score 64/100
-   Buy above: **₹12,881.75** (last close ₹12,739.00)
-   Stop-loss: **₹12,267.20** (−4.8%)
-   Target 1: ₹14,110.85 · Target 2: ₹14,725.40
-   Size: skip: 1 share (₹12,882) is more than your ₹5,000 per-stock limit
-   Why: closed at a 20-day high, volume 0.4x average, RSI 72, ADX 29
-   📰 <a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTkxEYllDWnFDZklqSFotemZ5RjBaYjgxZE11Wk52bEFyT2Z6aS0wX1pmanVNZmVDM3ZBd3kwcWhjcFdDSFdWYWR3TFpkeXNQOThlSnFSREdZejVRMFB4ZnBUWjc5UUlCMWViZGtQTjhXZnJnLW0wak1RVGJ3VkFDalZDSlRnMUR2R0pJYTVrUWl1dVROVjJUTGdsaXRzOFRFanJEWWRQSDJVdjA3NlJhaGNSenhoZ09sdmJFSG5DM1BKb3REellmdElSYVBNRXE5NTZfQlZR0gHWAUFVX3lxTE1OTERiWUNacUNmSWpIWi16ZnlGMFpiODFkTXVaTnZsQXJPZnppLTBfWmZqdU1mZUMzdkF3eTBxaGNwV0NIV1ZhZHdMWmR5c1A5OGVKcVJER1l6NVEwUHhmcFRaNzlRSUIxZWJka1BOOFdmcmctbTBqTVFUYndWQUNqVkNKVGcxRHZHSklhNWtRaXV1VE5WMlRMZ2xpdHM4VEVqckRZZFBIMlV2MDc2UmFoY1J6eGhnT2x2YkVIbkMzUEpvdER6WWZ0SVJhUE1FcTk1Nl9CVlE?oc=5">Technical analysts recommend Vijaya Diagnostic, Craftsman Automation and Infosys; advise sell on CG Power</a> (CNBC TV18, 11 Dec)
-   📰 <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNc2JyQ0lRM0RaWkdONF8zQndoRHZpcFZ4bVZEU3dqZEdiemNxcm5qYWZyb1FMZ1RQSnp2UVpaRlRHU0pOTlhHbHNoeXUxU1NzNzB2X2hzNWNHZkltZkt4eXBvcmpvMDloSW5NaXhXYXkxcUtIOGdqS3V1N3RLaUh1ckhtV18yZUNpaUtiUm5SRmJtVFRPdkJpXzdaYzBfSS1vNDRIdW5n?oc=5">What Craftsman Automation Holders Bought Into Before An 80% Run</a> (Yahoo Finance, 10 Dec)
+**4. MINDACORP** · Minda Corporation Ltd. · score 88/100
+   Buy above: **₹799.60** (last close ₹780.60)
+   Stop-loss: **₹757.85** (−5.2%)
+   Target 1: ₹883.10 · Target 2: ₹924.85
+   Size: 4 shares ≈ ₹3,198, max loss ≈ ₹167
+   Why: closed at a 20-day high, volume 25.4x average, RSI 70, ADX 31
 
-**5. ATHERENERG** · Ather Energy Ltd. · score 63/100
-   Buy above: **₹2,053.60** (last close ₹2,035.00)
-   Stop-loss: **₹1,953.20** (−4.9%)
-   Target 1: ₹2,254.40 · Target 2: ₹2,354.80
-   Size: 1 shares ≈ ₹2,054, max loss ≈ ₹100
-   Why: 1.4% below its 20-day high, volume 0.6x average, RSI 64, ADX 37
-   📰 <a href="https://news.google.com/rss/articles/CBMi_AFBVV95cUxPYWRzQ01CS3NXeDh2MlVUOGFmUXhWbTlJTWZVX0tDdHB2a1NHMWJRTFFyek03eHo0QlFkQkg0akJaT2F4TmRCQTZKTUI1eDhicTNHVjRSWi1iVzRSNGpDcEpUTXNJT1pvVnB4N3BHT1otRlhJTTBITXZmYkhyOGdEVzNEOFhTc3g4MjBDWWdqaGZlM1paNHRSSmJpbjZBSUR2WTVFV0NnR0dIcEE2NGxhbU5wS1pmSzA2VjdEYUFuMDFqcFF6SmZ3b0lKcEhSYWhQSTFScTVmNm55ZXg4RGNUek9WUzNGNWh3ODhGWXpMSnlwTlFkdGtHUE94RVLSAfwBQVVfeXFMT2Fkc0NNQktzV3g4djJVVDhhZlF4Vm05SU1mVV9LQ3RwdmtTRzFiUUxRcnpNN3h6NEJRZEJINGpCWk9heE5kQkE2Sk1CNXg4YnEzR1Y0UlotYlc0UjRqQ3BKVE1zSU9ab1ZweDdwR09aLUZYSU0wSE12ZmJIcjhnRFczRDhYU3N4ODIwQ1lnamhmZTNaWjR0UkpiaW42QUlEdlk1RVdDZ0dHSHBBNjRsYW1OcEtaZkswNlY3RGFBbjAxanBRekpmd29JSnBIUmFoUEkxUnE1ZjZueWV4OERjVHpPVlMzRjVodzg4Rll6TEp5cE5RZHRrR1BPeEVS?oc=5">Top stock picks by market analysts for today: Maruti Suzuki, Ather Energy & Coromandel International</a> (Business Today, 11 Dec)
-   📰 <a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSmVCZGR4OUFWYTIyVEZfa0RHMUxQLWZUenh6T0d0WWVsNVJNMmZKeUVIRC0ycFZVaTZybU1DUktQTU04WDhvSWZVQUV4MFZfdDNxM25SUnBzWEpTdzlOam14aFpMOTVZTDJ2LWU1ei1ROV9KWWZMNUNTU0tQaTRaZ25vbFpUTnFmVS1QaTVEdG1mV1prWFpXZ3g1bXlPcUdJME5BLXhTQmdXNWRHelBQOU9PdkN6Sl8yUVdVTFhJVFpfYllUYkNBNFhfb0V3ek96cEE5WnJjMGzSAeABQVVfeXFMTy1kV0dsaXBSRUwtRjN6T0NuYXd4ZzB0VkYyc3RQcnpnT29Hd3hmeUdsQThqa1dpWl92Rk5iOGp2X0FZNUVFMC1VX3hBRXI2d0VhTk8zZTB6ejg4dkYyZnpaQXlDNUg5Ui1pblZiQmt5SGg1X3ZBNFZKV003SlhZaGhrTU5WZVJicTNxSklFUVBZWWVOV05IM0ljYWRYQWJtNjlHUEdVbENnY0ZvaG1Nd3k4ODRzbWFNcG5RWHNjS3B1SjZUSy03UFRQMDBqOW5IcElHNmhrN3NLUW1vY29qVTQ?oc=5">Six Stocks To Buy Today, December 11: Ather Energy, Urban Company, GAIL, Zydus Life, And More</a> (NDTV Profit, 10 Dec)
+**5. DELHIVERY** · Delhivery Ltd. · score 76/100
+   Buy above: **₹479.55** (last close ₹468.25)
+   Stop-loss: **₹461.20** (−3.8%)
+   Target 1: ₹516.25 · Target 2: ₹534.60
+   Size: 10 shares ≈ ₹4,796, max loss ≈ ₹184
+   Why: 1.7% below its 20-day high, volume 4.0x average, RSI 66, ADX 35
+   📰 <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxONW5yVm9RUDRxS212aWp6MXg2RkhPYlB0bzEzcEE3ZndKOVRBOGpsQjBEZExKYldCc0Q2UXMyVVIya0VLUUh2QkZndWxkQ19nSGJsVzRKajZVUGw0NWFWSVpCOTFGdXVsaWJUVWxHX25NN0ZFZ2oyQTJWQmRBTmd4aGd6a0Z3S2ZtZkhGV0lHZVN2Z040cFVLbG9seWR3c3V5MU56TERpVnpYX0RyQmc?oc=5">Nexus Venture Partners Sells 0.71% Stake In Delhivery For Rs 253.9 Cr</a> (BW Disrupt, 15 Dec)
+   📰 <a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxOa2FHem1rTnM2NjkwaTdmbU1VZndKQm9zOEVzUUlFUjRvZWVGX21Fczl5ZE83NWM3RFVieUc0N0w3RkpCX0JRY0lNRTV1QnFVc2g5Q0lwQ1Z4UWEwTHN5WXZUQWtOVXdNOHo4WGxvNk11UUJqR0pOWkVocHhnTVE1MmlVcTBMV0lWUm5lRDNsa2lmeUJGbHBUemstVXJWaWRyTllNWVdKZzdvUU9hOU5BSVlGSnpIRzBYSUZsUWdpMDBkWDFENXVR0gHHAUFVX3lxTE5rYUd6bWtOczY2OTBpN2ZtTVVmd0pCb3M4RXNRSUVSNG9lZUZfbUVzOXlkTzc1YzdEVWJ5RzQ3TDdGSkJfQlFjSU1FNXVCcVVzaDlDSXBDVnhRYTBMc3lZdlRBa05Vd004ejhYbG82TXVRQmpHSk5aRWhweGdNUTUyaVVxMExXSVZSbmVEM2xraWZ5QkZscFR6ay1VclZpZHJOWU1ZV0pnN29RT2E5TkFJWUZKekhHMFhJRmxRZ2kwMGRYMUQ1dVE?oc=5">Early investor Nexus Ventures trims Delhivery stake again, sells 0.71% for Rs 254 crore</a> (Indian Startup News, 15 Dec)
 
 **━━ Top 10 with buy price up to ₹500 (all NSE stocks) ━━**
 
-**1. KRISHANA** · Krishana Phoschem Limited · score 64/100
-   Buy above: **₹251.75** (last close ₹249.72)
-   Stop-loss: **₹239.90** (−4.7%)
-   Target 1: ₹275.45 · Target 2: ₹287.30
-   Size: 16 shares ≈ ₹4,028, max loss ≈ ₹190
-   Why: 2.7% below its 20-day high, volume 1.3x average, RSI 62, ADX 45
+**1. SPORTKING** · Sportking India Limited · score 70/100
+   Buy above: **₹269.20** (last close ₹249.60)
+   Stop-loss: **₹247.60** (−8.0%)
+   Target 1: ₹312.40 · Target 2: ₹334.00
+   Size: 9 shares ≈ ₹2,423, max loss ≈ ₹194
+   Why: 8.4% below its 20-day high, volume 7.9x average, RSI 58, ADX 31
 
-**2. ROTO** · Roto Pumps Limited · score 61/100
-   Buy above: **₹77.80** (last close ₹75.82)
-   Stop-loss: **₹72.90** (−6.3%)
-   Target 1: ₹87.60 · Target 2: ₹92.50
-   Size: 40 shares ≈ ₹3,112, max loss ≈ ₹196
-   Why: 5.1% below its 20-day high, volume 1.6x average, RSI 67, ADX 31
+**2. SPAL** · S. P. Apparels Limited · score 69/100
+   Buy above: **₹215.45** (last close ₹209.60)
+   Stop-loss: **₹197.50** (−8.3%)
+   Target 1: ₹251.35 · Target 2: ₹269.30
+   Size: 11 shares ≈ ₹2,370, max loss ≈ ₹197
+   Why: 10.4% below its 20-day high, volume 2.4x average, RSI 62, ADX 38
 
-**3. EIHOTEL** · EIH Limited · score 61/100
-   Buy above: **₹369.75** (last close ₹356.35)
-   Stop-loss: **₹351.55** (−4.9%)
-   Target 1: ₹406.15 · Target 2: ₹424.35
-   Size: 10 shares ≈ ₹3,698, max loss ≈ ₹182
-   Why: 2.3% below its 20-day high, volume 1.3x average, RSI 67, ADX 41
-   📰 <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQeUVXcWxOUlBCb215V1hzQmY0RThSbWRuWVNOOHFrUjJaa0VBTkJIOXl4OVR0SWt4cXpTTEhpUmZQTWZIY1hGZzhxaGdtcHlVTTBGRWRfWmxLWldkQWNZN29RM182TkNhT3FUaDF0enR5RW9Ddy1EeGd5NGVJUndHWTFHSk85Z3NxeXNjSm0wTHI2aHRGMktqV1c2VVd0UnJaeDdmRWNyUG1YMzdpZ2ZuaEFyb0syeGNQbnfSAb8BQVVfeXFMTmxSV2UtLVpjZF9pQ0o5MFhhMjM4WDFHTlowVzB4cHBYV2pnMnhTai1NTEhoVXV4MVZZVjhMWVVjZVdwS0J3amZqUXdtOTlQdXdfQUZ6ZVl3NFB0YUU2VXFCVHdpckFYaFVEQk1IX0NNeEUyRm1iRWJZSHIwaFhCcW1tdXE5aVBNdVBjRVQ0QTRIejdycG5xSUpQUHl4XzY3RWcxc1lrUnNUTmJHYlFYTm8wNmNvYVJJWk5YV2dHd3M?oc=5">EIH Limited wins 30-year contract to run Shimla’s iconic Wildflower Hall</a> (CNBC TV18, 10 Dec)
-   📰 <a href="https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSEdqU1Nyb19pbS1PQ1drdEliM0s0S1IxNTlJbkJZZXBJTW1RdnJPSGNIdWFYVi1yMDdwekZDdFJBWC1EcFBHRXZOSGZaMkJrWGl5b01IUnp5R2hJdXdMcW1xWVdWbHRjQktyZGRJT3J5QUYtRjEwUHk2LWlodjZwNWlpZkphUjJ0LS1qMDVPR2g2cTVfTTZjcmhQOThxX0tQdm4xNzB1dFhfZzZqaEk2NW1qRnJZVW0wN1VzV2lvOXRKOS1mLTVhaHVwUlJCQkl0T0VhbldRTzFRNmczODUzcC0wOXgyZWxveWtBbnpXdkVVY2luUTNpMQ?oc=5">EIH Wins Wildflower Hall Operating Bid in Shimla, Yet Stock Slips Over 1%: Can Luxury Room Rates Offset a Steep Revenue Share?</a> (Dalal Street Investment Journal, 09 Dec)
+**3. SHADOWFAX** · Shadowfax Technologies Limited · score 65/100
+   Buy above: **₹332.20** (last close ₹323.65)
+   Stop-loss: **₹314.00** (−5.5%)
+   Target 1: ₹368.60 · Target 2: ₹386.80
+   Size: 10 shares ≈ ₹3,322, max loss ≈ ₹182
+   Why: 0.7% below its 20-day high, volume 0.5x average, RSI 64, ADX 29
 
-_Only 3 stock(s) scored 60+ for this list today._
+**4. CUPID** · Cupid Limited · score 60/100
+   Buy above: **₹468.85** (last close ₹437.75)
+   Stop-loss: **₹440.65** (−6.0%)
+   Target 1: ₹525.25 · Target 2: ₹553.45
+   Size: 7 shares ≈ ₹3,282, max loss ≈ ₹197
+   Why: 7.8% below its 20-day high, volume 1.5x average, RSI 62, ADX 37
+   📰 <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSUtDUlVXOTU4S2ZCSFdlXzFqRWY0bG1pUDhGbkdyS0xsVmtxcmVyRWF3S25tRmw0ZmFwcm1KZ255TmVGVUFRUEs5ZElqZC1va0pZWWZoYUlmeG9zTWlxQjNnanJza0VidU5SZW9JRi1DbW8yWldBbTZlaTRhOGtBOXU4RUl3QU9SeWdrbnZWN2VVY1c2OHFqY3l4V3FzNTFzR1Y5dEJXR2ZxWjdtc1ZJMkZPdDlaVnVuUV94XzBNUV9nN21idHYtOXR1NzNoUC1BREh3cG1fcnFqLUk?oc=5">Cupid Shares Extend 13% Three-Day Decline Ahead of F&O Inclusion on 30 December 2026 After 500% Annual Rally</a> (Kotak Neo, 15 Dec)
+   📰 <a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaTJTWllUTmk0TklqUzN5NkVwM1N5di10bjdBZUNjMG1tQ2lpWXB3Q2Q2eTAzTXdCdlJQU1R1cGt0Q3ZpbzhsUlNVTnFNVVFQclFWWE9pbUUzbzZOVXllX0VmSlM2YjlIUXN5a21KVC0xZDRaM3FmLURFWmh6aW9adXBqeWdjZDhZSnBLeUlxOWU2U3pUeHd2aGZpWTBIc1Ytcl9IbUkxVGVMZWI5MFVXUzl1RGVscnBFQmY4SzZmTXE5MlNqbUEtNU5oNHlCSXJodzY2UlM4YjlOQ25pdzJnedIB5gFBVV95cUxNLW80RW03bXRBS1pwel9qQnhoTjIzU1d1d1FzWVRKTXBPSmcxWWRGaEtuNVJWTTYtZUlvY24zSE1FSzI2OU5vemstSTVuTW5RZ1I2a0VELWNUTTF1cWVXV3pEeGg3aGFldDVDSlZXd2lTWGZ0LUM0SWRhLXZXZzMtcUhEdE50SGlFR2dCVnpOVGRuN2loN2JfcHhIQkMxanc4QmtkWi11aEppQUx0TUYwNHhLQXhCdS1tX2V2YTZSR0UwR0dwV1VmQk9wS2d0WDgwa3IxTEJ3Zl8xejhqbjQwSFNBNEJiUQ?oc=5">Cupid shares fall 6%, extend three-day fall to 13%, ahead of F&O inclusion from Dec 30</a> (Moneycontrol.com, 15 Dec)
+
+_Only 4 stock(s) scored 60+ for this list today._
 
 _Rules: buy only if the price trades above 'Buy above' within 3 trading days. Exit at the stop-loss, no exceptions. At Target 1 book half and move the stop to your buy price._
 
-👉 For live updates on a stock, reply e.g. <code>HAL start</code>. Send <code>help</code> for all commands.
+👉 For live updates on a stock, reply e.g. <code>ANGELONE start</code>. Send <code>help</code> for all commands.
 
-**Track record**: 49 closed trades, 21 wins, 28 losses, win rate 42.9%, average +0.44% per trade. 42 in trade, 11 waiting for entry.
+**Track record**: 58 closed trades, 25 wins, 33 losses, win rate 43.1%, average +0.56% per trade. 41 in trade, 11 waiting for entry.
 
 ⚠️ Computer-generated signals from price rules, for learning and paper trading. Not investment advice. Past patterns do not guarantee future moves.
