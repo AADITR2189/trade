@@ -1,76 +1,82 @@
-**📈 NSE swing setups for Wed 16 Dec 2026**
-Prices up to the close of 2026-12-15
-Market: 🟢 **Bullish**. Nifty 50 25,932 (+0.04%), RSI 63
-India VIX: 15.0 (+0.8%), normal
-_Not available today: NSE filings, NSE results calendar. News checks are incomplete._
+**📈 NSE swing setups for Thu 17 Dec 2026**
+Prices up to the close of 2026-12-16
+Market: 🟢 **Bullish**. Nifty 50 25,667 (-0.90%), RSI 56
+India VIX: 14.6 (+2.3%), normal
+_Not available today: Google News, NSE filings, NSE results calendar. News checks are incomplete._
 
 **Updates on earlier picks**
-⌛ APOLLOHOSP: time limit reached, closed at ₹9,440.00 (+1.49%)
-⌛ ORIENTHOT: time limit reached, closed at ₹181.97 (-0.04%)
-⌛ GHCLTEXTIL: time limit reached, closed at ₹157.32 (+7.35%)
-🏆 GLENMARK: Target 2 ₹3,084.35 reached (+10.39%)
-🛑 DRREDDY: stop-loss hit at ₹1,366.60 (-2.93%)
-🎯 RKFORGE: Target 1 ₹907.85 reached. Book half, move stop to entry.
-🛑 PETRONET: stop-loss hit at ₹334.40 (-3.27%)
-🛑 KOPRAN: stop-loss hit at ₹279.90 (-8.41%)
-🎯 SBC: Target 1 ₹80.40 reached. Book half, move stop to entry.
-⚪ HAL: never crossed entry ₹5,707.40, idea cancelled
-⚪ RBLBANK: never crossed entry ₹424.35, idea cancelled
-🟢 SUNPHARMA: entry triggered at ₹2,005.00 (2026-12-15)
-🟢 ASTERDM: entry triggered at ₹834.55 (2026-12-15)
-🟢 MINDACORP: entry triggered at ₹799.60 (2026-12-15)
-🟢 DELHIVERY: entry triggered at ₹479.55 (2026-12-15)
+⌛ OBEROIRLTY: time limit reached, closed at ₹1,865.00 (-0.16%)
+⌛ MARICO: time limit reached, closed at ₹955.00 (+3.15%)
+⌛ WELSPUNLIV: time limit reached, closed at ₹286.20 (+2.38%)
+↩️ WOCKPHARMA: fell back to entry after Target 1 (+6.18%)
+🛑 GAIL: stop-loss hit at ₹184.95 (-3.32%)
+🏆 SBC: Target 2 ₹83.35 reached (+9.90%)
+🛑 MAHABANK: stop-loss hit at ₹101.60 (-4.87%)
+🛑 ENGINERSIN: stop-loss hit at ₹301.65 (-5.85%)
+🟢 SPAL: entry triggered at ₹216.00 (2026-12-15)
+🟢 LT: entry triggered at ₹4,278.55 (2026-12-16)
 
 _Sizes for capital ₹10,000, risk 2.0% per trade._
 
 **━━ Top 5 at any price (Nifty 500) ━━**
 
-**1. LT** · Larsen & Toubro Ltd. · score 90/100
-   Buy above: **₹4,278.55** (last close ₹4,261.00)
-   Stop-loss: **₹4,170.25** (−2.5%)
-   Target 1: ₹4,495.15 · Target 2: ₹4,603.45
-   Size: 1 shares ≈ ₹4,279, max loss ≈ ₹108
-   Why: closed at a 20-day high, volume 2.1x average, RSI 66, ADX 37
-   📰 <a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxQU0V0YmdiZUVLeGhCNXl4d19fcjBsUnh3bGI4YlJqYkZ0cmNlU3RSZDFXMF9vUUtMd3hMWWdUU1lGcjlZTHE4MlpRdWdNN0phNGkxSnFxbGNUU01ORFZEQXRkRkxXMWVvM1M2blVYUHFKbEhtVnpucDY2bkt5YWFfaV9wX3k3YU8ydWd6dlpBM3pGX296OTM5ZjhSZnBkR3dUeVp0VjFnMVB4NWxQSFBJczZWejI2amt0SXpWOTJrZWFsUFBHX3c?oc=5">Larsen & Toubro completes disposal of entire stake in L&T Metro Rail Hyderabad</a> (scanx.trade, 15 Dec)
-   📰 <a href="https://news.google.com/rss/articles/CBMigwJBVV95cUxPUHhoYlJPUXJkR2tqLUdZdGJBdnNVRHMta1dXblFGd01nYXFGU2dEb2lTRkRpR09zYUFZTUdjZnBZUVBzOTZVT0VVOG9mU3dHU3NVcDVvQU9QWmZ1WUdIaDN1S0RQQVFzQkR6R2Uyc3VFc1lKazBBTXA5QWhPQkhURUZVZmM4YTFHNXhzaDJXdThUSllxTHNXSUFNYXVUT3VyMklhd3BnM19WYUV1TDdDTkh1WW5NSUR1S01hc2VfWVFDWUtMVnVXZl91RzlldXhvT0ZRNVh4R2JKcDNQc1EwOGpqV3dYUUNNdWRmSXpka2F4NkxjeFd3RHg3X2JiNkd2bWtB0gGIAkFVX3lxTE1Mbkd5bmpQcWV4cHc2WG1qYXRwSGk2bk0tbVdLcGRKTjFhNHFGRXptZlFGVzZBMFRfVFZmX1NRUlZxVGYxMzR3cFdfUGFRNks2Yl85SGI2Tng3R2o3N18tMERpWU53MnZydXRpQUZBanI0Zkp2ZVVINXlFeUtuZEl4cDhPeEdHY2tRci0xci11LXVUWjh2amZYVFBsclJkNzNsS3JZc1ZNNzlHLVZMZ2l0eGVGM1J3RnRyNGxmVm1tYzROSEdGX1FZb252NWstQWp0Tm8wM3RGWHRVLTBhUThtUU83SVg3R1FDMkNhSFNPb2p4bGxwQXFBZXZmd0x0VzFsUzMyU0w2ag?oc=5">Larsen & Toubro shares in focus as Nvidia acquires 14% stake in AI infra subsidiary for Rs 218.6 crore</a> (The Economic Times, 15 Dec)
+**1. PVRINOX** · PVR INOX Ltd. · score 81/100
+   Buy above: **₹1,728.60** (last close ₹1,721.90)
+   Stop-loss: **₹1,647.25** (−4.7%)
+   Target 1: ₹1,891.30 · Target 2: ₹1,972.65
+   Size: 2 shares ≈ ₹3,457, max loss ≈ ₹163
+   Why: 1.4% below its 20-day high, volume 1.7x average, RSI 62, ADX 43
+   📰 <a href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSzloMUwtM3V4b24zQ3NOM2otTDYtUkswNXpLRFhzMWFhbjJpS2I3UVF6WXpKUVQ0QjY1UGV1UGVoZmk0MW5PcFU5YnR5bVVXa3Z6WE41RXMxRUJKcnAzUFZKbGRPaUZxc3VSNVBITlBRLS1BVW15VzhWZjNVOGRkMkJLRlJob0V4THFJbjllNEgxYzFWTTVQdlk5WHZ0MWlxRGR3SWpudFpReExKczRCTDBfV2p0V1lvanZzQ2VPYzNHeU9xc20zZmxvaXdOMEtYU1FsZFFWak5oNXRick1nMVdfaWvSAeoBQVVfeXFMTjJxN1NYV3ZqOWg5MUhuclcweUdJLU41N2pZaEItYU50c29PLTlZUEV0U09mS3Y1ZlNkZHA1VUJjTUZuMERpN1k1QjEyMkRXLUxNZWJyMUZuZk52ZXBmZG1McXlMMEQ5Mm1jSXI3a1FNOTZuYkZyUVRlVkpUMGN4VDlfbW9DeVJKWE5ZSVByQTJBVmpmek5DVkxBQTh2dGVrRjV4NDYxb0hCUlVRMC1hbUl1NU9aMVNwTUdoTGZsMUwtbTdXeVpPWmg0VlNlY1NjQjRHR2RuRDlqYTV3cjVCZTQ3NndoQlp4bnpB?oc=5">Lupin, BHEL, PVR Inox signal fresh breakout on charts: Jatin Gedia</a> (Business Standard, 17 Dec)
+   📰 <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNUUF4OFhDTzZ4bVJCSEF0c04zYXpBTzVWMmo2VnF5aDl5RWxUMDdfOFdHNGhiRDVfN2Qza1Z1TklKZGVxR1h3emNMMVNGaGN3eDd6N05GYVRZeWJoWk1MeS13dlBYYTJjdUVYSm9XOHpyekpoMEdYczJFUmxGenNjcUJmRDJfUy1sR2JtNWp0QlhNakZVWnJrNGhGYkhST0hE?oc=5">Lupin, BHEL, PVR Inox signal fresh breakout on charts: Jatin Gedia</a> (IndiaIPO, 17 Dec)
 
-**2. GLENMARK** · Glenmark Pharmaceuticals Ltd. · score 90/100
-   Buy above: **₹3,109.25** (last close ₹3,083.10)
-   Stop-loss: **₹2,966.60** (−4.6%)
-   Target 1: ₹3,394.55 · Target 2: ₹3,537.20
-   Size: 1 shares ≈ ₹3,109, max loss ≈ ₹143
-   Why: closed at a 20-day high, volume 1.7x average, RSI 70, ADX 58
+**2. TORNTPHARM** · Torrent Pharmaceuticals Ltd. · score 75/100
+   Buy above: **₹5,268.05** (last close ₹5,184.50)
+   Stop-loss: **₹5,109.35** (−3.0%)
+   Target 1: ₹5,585.45 · Target 2: ₹5,744.15
+   Size: skip: 1 share (₹5,268) is more than your ₹5,000 per-stock limit
+   Why: closed at a 20-day high, volume 1.3x average, RSI 67, ADX 33
 
-**3. SANSERA** · Sansera Engineering Ltd. · score 76/100
-   Buy above: **₹5,511.00** (last close ₹5,413.10)
-   Stop-loss: **₹5,231.30** (−5.1%)
-   Target 1: ₹6,070.40 · Target 2: ₹6,350.10
-   Size: skip: 1 share (₹5,511) is more than your ₹5,000 per-stock limit
-   Why: 1.4% below its 20-day high, volume 1.9x average, RSI 73, ADX 33
-   📰 <a href="https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWmdJU0hzYXF5ZWJlT3Q4MDNBT0ZrVEhLSnJnVU1kUjFKZDVOMlBHMDVLazhoMExEclo1UzlneGRtLWVOT2EySFZZS3otYjhHZFQzbmxKTGY4alYtTEZXWGc2ZzJCcnZodW14WU1hbmhkTUVBUzQzVVhQUFdBWFE2ZG81MlctN2VyTGNvQmRDTXJvQXBXOG1LUEE0QVF5OGJZSE5FNUs5WG5qMUFZRFgzb3pqZWxFSmJILWhpMWF0dEtMdi1Tb19aQ1pWR2t5bENvZHBReDhqdmdOaFhaRWV1MUpVei1jbW5OTE5iU2RUZmFVNERxQnfSAfsBQVVfeXFMT2lUVmpBVTZHTk44Z21yYXFaYVdfRVFqaEpkM3lUdVdKbkFEOWdxV0s3cW16b09NR0RJUE5hWVd6QkdOLWEyc2ZLd3lwRHFKU1FodUhVZW1UR1JzZ0pYMTl6SFpFODAzdDNpWlRsNjZhNXQ4QmxDVG13RTBTQmhFbldVcF9tYkhtSVdReW4tWFRVNTU1N0p5dEZxNDhlYWctM2dtbWZVYUJVMXNiSE82WHVQRGJIYzBudUJOdVVNZzlRNWpOVzdTNHZoM2NwajJBREkyUFhIbnVpMUVCLXBEV091aXpUN0lnTlNfZGJNTXpwWG1lVjVONm5jVk0?oc=5">Sansera Engineering block deal today: Promoters may sell up to 5.57% stake amid 207% rally in 2026</a> (Business Today, 16 Dec)
-   📰 <a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcEdiZGNsVkl4QV9pLVE2UlBJdXgyTlFqdTlBNS1FY3ZqdldGUXh3cElQMXVDMDA5RENocUxtOGQyOUgtYktnQThjNlA0NnlzY3VjSlBrLVJGSnJBdmptd3R2aDYxVzdhVDRmblVYMlFpQXo1bDk5YW5TNWR3SzMzdlAxZm95YWx1UGVZc3hZUWNfZmUtM1IwemRYZHlHUzdLZEgwQlNtZE0zSVdPeHpsTUlzQV9wM21rVW1VRlV2VXd0NzBkMVRPdWJyYTlDOHMwWF9oTHFZeFB2RG1C0gHkAUFVX3lxTE5ocWNMSjlDVklNNzdwVHdaTkswYmMxaGJqR05aQl9PVDdjbzFhZnhFS1didF9fTHd1QmNiaTU3bmVUaHd2UVhaYXpqUXNrQ1JNdjg0SnRNQkl2bWhmRDdMUlo5N2Vpb0RpUFZWX1ZWZllocTVKZWFjOHhyTGwyTENIckxBLTF2dXVXQ1k5Y0hLcDh2a3hjWWtVSmhzSGpQZW9IcEFINFlvY0ZiWUM3dWdNNnRGY1dZRHZHTWpJUzY0YlJqV1p5WXF6Q0xLYzc5TTM4OHc0Rk9rZHN4bnVUdHAtMm9BdA?oc=5">Sansera Engineering Block Deal: Promoters Look To Sell 5.57% Stake Worth $200 Million; Check Offer Price</a> (NDTV Profit, 15 Dec)
+**3. HDFCBANK** · HDFC Bank Ltd. · score 66/100 (news +5)
+   Buy above: **₹882.40** (last close ₹879.00)
+   Stop-loss: **₹856.20** (−3.0%)
+   Target 1: ₹934.80 · Target 2: ₹961.00
+   Size: 5 shares ≈ ₹4,412, max loss ≈ ₹131
+   Why: 0.8% below its 20-day high, volume 0.5x average, RSI 68, ADX 44
+   ✅ <a href="https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNmszYThvNWR1akhJSS1qb2VLN2NfNk5oT3ZWMUhZMm01ZFN5QTdLZlhHZVhjX0EwRk1YdV9NS1JSZlBzMWp4MTZ1VE9PUG1zMUxCX2pQMnhBWDg2OFoxMV9BeDJVcS1KY0E3NE45emJxUzdYTGtKNXFkcWVkOUJ0TE1ITEhHNjlCR3lYdUdnUnpxT0RGUmEtZ2ZfUjF1ekVjWm1ITzF4a1JGUkxFM0NCRkkzMlFVS25kV3VfYUNsT21Pcm1MUEEzYVdnLUpRVzBtc1M3aURVM3VTZG9pSTJpaURmWU53dlAyS3FrdGJsSFl0Q2xxcnByOTR1Z9IBgAJBVV95cUxOazdkY3JtdzJBRE9MUjRZa25FbERoakFpZWQwUTlzajNmb3BOTDlQT25WX0Q5VUhPang2Sk10R2F6NEc2MXM0ekV4c1Q0aV9ZMWxyaHV0ZVhOS0FsYk8tSlo5Q1FuUTNVcXczSVhOUW9FYkhiTDN2dEZmaVVfU3p2R0VFcVhiLTV5UXpYeEZhOWpnYkRTcmpVd0lXZ0steXV0LXlBV0FTTEJyM3Z1M0tkUmtodWtjb3FBVEhoZUxGaUpRMU9rZUhhcDZ4Und1MFRyaG1tTEtTaXlHSGJYYTROT2c3Zk1MV1ZnaklOLUVST0pLRDJ5elV6R2ItajlHTzBK?oc=5">HDFC Bank share price target raised by Bernstein, retains lender as top pick among bank stocks</a> (The Economic Times, 16 Dec)
+   📰 <a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxON1J2c3VVM1p4RnpremxWa2lndHdlZ1pxYXdwcXBTZ0J1YzNaU1ZxSzhyNGNQNjBheDd2dDk1S0hUQ1JibmduYzQwbTU3dDRYUW9UNHEzWVh6akVPcHlRRjlPMzZ0clQ5V3BoaGR3Ry1vaTV6dndaMTNjSlhsRjZPakszLUdnZlJ6RWF0WmlxOUgwQkZBY2FGcXBQMkE2d0s2NEppdFNRMkVURzdXWUdqckRCMFYyaDBzV1VsQ21BNjA3YWNXajVMLU9LeTUzQdIB0wFBVV95cUxPa0xGeEZzNWNMTldJckY0dWo1MUkzYkJtZnFqWWtHekNOOFVDZjNIc0xIaXlWME9wQ3hZSEFNbFd6TEYyMmJrYlA2T1BqQ0pfWG5HbE9ROEI0UEFKcmdVdlVmS2ZVNE1HMWNUcTlBNmF3YVpac0pPX2R0ZWRkRV9RUmlqaHp6dEZycmhJRW5JX1l1YS1idHJQQmRPd3k4MktNUHZCQXp4VVVyeDdiT2t2b1J6aFBlNUhTWVVVX1JxYklOTW9fMmh3YnBnNmJPdUQ2RmFN?oc=5">HDFC Bank (NSEI:HDFCBANK) Stock Looks Pricey Following Its 30% Five Year Return</a> (Simply Wall St, 16 Dec)
 
-**4. SONACOMS** · Sona BLW Precision Forgings Ltd. · score 76/100
-   Buy above: **₹1,015.45** (last close ₹999.00)
-   Stop-loss: **₹975.55** (−3.9%)
-   Target 1: ₹1,095.25 · Target 2: ₹1,135.15
-   Size: 4 shares ≈ ₹4,062, max loss ≈ ₹160
-   Why: 1.4% below its 20-day high, volume 1.9x average, RSI 72, ADX 28
+**4. APOLLOHOSP** · Apollo Hospitals Enterprise Ltd. · score 66/100
+   Buy above: **₹9,664.30** (last close ₹9,566.00)
+   Stop-loss: **₹9,393.55** (−2.8%)
+   Target 1: ₹10,205.80 · Target 2: ₹10,476.55
+   Size: skip: 1 share (₹9,664) is more than your ₹5,000 per-stock limit
+   Why: 0.8% below its 20-day high, volume 0.8x average, RSI 70, ADX 41
 
-**5. CHOICEIN** · Choice International Ltd. · score 74/100
-   Buy above: **₹786.00** (last close ₹778.10)
-   Stop-loss: **₹762.15** (−3.0%)
-   Target 1: ₹833.70 · Target 2: ₹857.55
-   Size: 6 shares ≈ ₹4,716, max loss ≈ ₹143
-   Why: 0.9% below its 20-day high, volume 2.3x average, RSI 65, ADX 25
+**5. EICHERMOT** · Eicher Motors Ltd. · score 64/100
+   Buy above: **₹8,542.05** (last close ₹8,430.00)
+   Stop-loss: **₹8,267.60** (−3.2%)
+   Target 1: ₹9,090.95 · Target 2: ₹9,365.40
+   Size: skip: 1 share (₹8,542) is more than your ₹5,000 per-stock limit
+   Why: 1.1% below its 20-day high, volume 0.6x average, RSI 69, ADX 43
+   📰 <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPY0pPVmRWdHBaTlVpVFdfUWIyZ3kxWEdxRk1kdXlnbnd3cWQ2U2o0d1F1aFFuZ2daMVNlVEVSbS1KUXFFQmRfS3lweDczU2xIM2o3OGF1WUFoQzRHY0dIaU5Fc1BWaDRBOWJuX0Y1bkVPRnJySVZ3VU0xTms1SXFiOFZRQ2kzUWxDdUxNSEhZOWgydnJXNE1kT2Z5d3djVEc3Mmg4?oc=5">Eicher Motors Shares and Two-Wheeler Trends</a> (Kalkine India, 16 Dec)
+   📰 <a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxOZzVlUHZ1Vm9KRTRDaVlwU1hsaERPWU1DQXA0R0JMRjFVaDZ0MTdFSWpUbFhvUjRLc3c2UzItcmN3R2Vmdk9TUF9KUm1DRWEyVFBmRk5hal9fRm1OWEVmOFozbm9UdWpvdmJuN0c3eXhkRHlSUkJDZkRiYkpiMDZTa3lZQmZXTnZyenBHN3FpRllVYk1GYTZrVTVvaHZaM0c0NkpITEtjWlJzdnBrS2RKUjRGcTY4LUtRRERYdldvMlBCOUxrMEdTa2JsMkhRblE?oc=5">Eicher Motors Publishes Notice on Special Window for Physical Securities Transfers</a> (TipRanks, 16 Dec)
 
 **━━ Top 10 with buy price up to ₹500 (all NSE stocks) ━━**
-No stock passed all the rules with a score of 60+ today. No trade is also a decision.
+
+**1. KOPRAN** · Kopran Limited · score 68/100
+   Buy above: **₹315.05** (last close ₹307.60)
+   Stop-loss: **₹288.60** (−8.4%)
+   Target 1: ₹367.95 · Target 2: ₹394.40
+   Size: 7 shares ≈ ₹2,205, max loss ≈ ₹185
+   Why: 1.3% below its 20-day high, volume 1.2x average, RSI 62, ADX 33
+   📰 <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQWW1FdUJ0cklKUWNlREJjQjdJVlVmNjQ1R014TWo4elNKalRyUnhyM0lDUTNhN0t5aVFfUXQzT0F0VkJDNVY0bE5vV1FjcDZqQnNzN01UdlV4MlpnbUdlQmdqdHktVFN2SS1MTDhIVjAtblZZN1hHYU91VFN4eG5oVXpycDhEcEZLQ2tTRVBPQlRqazBSdDlUel9MX1g1VTBVbFp1U1liZ2drSkQzTHo0R2l5TWllT1Utc2c?oc=5">Kopran KOPRAN: Vikas Vij Appointed CEO of Research Subsidiary</a> (Kalkine India, 14 Dec)
+
+_Only 1 stock(s) scored 60+ for this list today._
 
 _Rules: buy only if the price trades above 'Buy above' within 3 trading days. Exit at the stop-loss, no exceptions. At Target 1 book half and move the stop to your buy price._
 
-👉 For live updates on a stock, reply e.g. <code>LT start</code>. Send <code>help</code> for all commands.
+👉 For live updates on a stock, reply e.g. <code>PVRINOX start</code>. Send <code>help</code> for all commands.
 
-**Track record**: 65 closed trades, 28 wins, 37 losses, win rate 43.1%, average +0.57% per trade. 38 in trade, 10 waiting for entry.
+**Track record**: 73 closed trades, 32 wins, 41 losses, win rate 43.8%, average +0.61% per trade. 32 in trade, 14 waiting for entry.
 
 ⚠️ Computer-generated signals from price rules, for learning and paper trading. Not investment advice. Past patterns do not guarantee future moves.
