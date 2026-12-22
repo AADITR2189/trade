@@ -1,120 +1,74 @@
-**📈 NSE swing setups for Mon 21 Dec 2026**
-Prices up to the close of 2026-12-18
-Market: 🟢 **Bullish**. Nifty 50 25,729 (+0.27%), RSI 57
-India VIX: 13.4 (-5.4%), normal
-_Not available today: Google News, NSE filings, NSE results calendar. News checks are incomplete._
+**📈 NSE swing setups for Tue 22 Dec 2026**
+Prices up to the close of 2026-12-21
+Market: 🟡 **Neutral**. Nifty 50 25,563 (-0.65%), RSI 53
+India VIX: 13.6 (+1.7%), normal
+_Not available today: NSE filings, NSE results calendar. News checks are incomplete._
 
 **Updates on earlier picks**
-⌛ ICICIBANK: time limit reached, closed at ₹1,636.30 (-1.03%)
-⌛ ETERNAL: time limit reached, closed at ₹410.25 (+8.32%)
-⌛ FILATEX: time limit reached, closed at ₹110.83 (-2.95%)
-🛑 UNOMINDA: stop-loss hit at ₹1,387.15 (-4.28%)
-🎯 SUNPHARMA: Target 1 ₹2,127.20 reached. Book half, move stop to entry.
-⚪ SPORTKING: never crossed entry ₹269.20, idea cancelled
-🎯 SPAL: Target 1 ₹251.35 reached. Book half, move stop to entry.
-⚪ SANSERA: never crossed entry ₹5,511.00, idea cancelled
-⚪ SONACOMS: never crossed entry ₹1,015.45, idea cancelled
-⚪ CHOICEIN: never crossed entry ₹786.00, idea cancelled
-🟢 PVRINOX: entry triggered at ₹1,728.60 (2026-12-17)
-🟢 TORNTPHARM: entry triggered at ₹5,268.05 (2026-12-18)
-🟢 HDFCBANK: entry triggered at ₹882.40 (2026-12-18)
-🟢 APOLLOHOSP: entry triggered at ₹9,664.30 (2026-12-17)
-🟢 ANANDRATHI: entry triggered at ₹2,519.05 (2026-12-18)
-🟢 POONAWALLA: entry triggered at ₹540.45 (2026-12-18)
-🟢 MARICO: entry triggered at ₹961.95 (2026-12-18)
-🟢 CIPLA: entry triggered at ₹1,534.90 (2026-12-18)
-🟢 NYKAA: entry triggered at ₹383.30 (2026-12-18)
+🛑 NH: stop-loss hit at ₹1,979.60 (-3.86%)
+🛑 BANKINDIA: stop-loss hit at ₹162.30 (-4.73%)
+🛑 TORNTPHARM: stop-loss hit at ₹5,109.35 (-3.01%)
+⚪ EICHERMOT: never crossed entry ₹8,542.05, idea cancelled
+⚪ KOPRAN: never crossed entry ₹315.05, idea cancelled
+🟢 BSE: entry triggered at ₹4,341.00 (2026-12-21)
+🟢 GROWW: entry triggered at ₹247.50 (2026-12-21)
 
 _Sizes for capital ₹10,000, risk 2.0% per trade._
 
 **━━ Top 5 at any price (Nifty 500) ━━**
 
-**1. BSE** · BSE Ltd. · score 98/100
-   Buy above: **₹4,336.70** (last close ₹4,317.10)
-   Stop-loss: **₹4,134.25** (−4.7%)
-   Target 1: ₹4,741.60 · Target 2: ₹4,944.05
-   Size: skip: 1 share risks ₹202, more than your ₹200 per-trade risk limit
-   Why: closed at a 20-day high, volume 4.7x average, RSI 67, ADX 43
-   📰 <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTmZaUmU5bHh5dDJzc0o0S2czSnRvaW1CQXE0RVNvQ0ZmaXlSRjlzTlZTOXZhY1EwZUhkVlg1TDFMVjJkanpVV3dQUmdRTFJpVUo0RjZEN0I1ckV6MlU1TTZaUENBdk5fS18tU1RBQ2VkV25CaEx2cVE2dFlVVG9fX1FZeTQ2Q1lvLVRaRk9rTEl3THpSNUpQc1BqQTM3eXlRR0RYMmRJVVjSAa4BQVVfeXFMTmZ3cGw2SFpXQlJVb1pzSGJSQkRYNFpKQnd4bDlUa0hzblJTdzk1elloZXNhcmlTQzBaTVphNUV4bkg5TnBleWw0dU5yR3hRLVFVVUlsWmstNUtkbkZyYWRQa1dqdFlYUkI3cDlJSzJDSnVNdU5rRmNoRXFnbVdiYUQxTGtGRThweXhYODN2T0hfNWJ3ZHlGeWRCcEpuNlNlQ0llTVV5RlgwV1RwdVJn?oc=5">BSE flexes its pricing power. Is there more steam left?</a> (Livemint, 21 Dec)
-   📰 <a href="https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSU44YVpPMDUydGlza3p6X3RyX0R1di0wbUo0QXI1Qnk0blN6MXVKWC1tLVpkdXNfZ1B3YTMteDdwUVdQU2tJcnd4XzUtVXBBZTI0SzhfMVZaSDJlNTBFRVhiQ1NCeXYzYmN1YUtURUU5VjNKSjgtdVZsX3FEU0xYTjVma2dzQnVlTGNWbnFKRGNoWjFHQ1IxR1gxRmxpb3I5Q1dxS2xwY29RSW5hSm9LbktjUU05dGVnZ0hsMGtzUGtnN2tRRVhlOEh1TUlXMUM3R0p5U0k1NTNPV2ZmSXZtbXU2QkxPdEIyNGR2M2dPa9IB9AFBVV95cUxOaUloNWRnUnlTV1c5UUNwRmw1TXl4dmxEMUc0eUMxWVNTSVRyal81eVlqNl9WMElyVTJackJ4bGt4WnV0bG9ydzQyMGhJM1IxVm5JdWRBdkxSbE9FOWozMm9EVnZUbFpBNDU3R01WVlFKbWtPNDVuWS05RHYxaEk0LUNFTmxteExYWm81SVVXeFNfc0JnMkVJLU1YaXphMWdpR3B4bzN1OGpaX2VYS2pJVkxTUUc5MWN0WXB4cjVzY1RQWXFONnRmckc1NU9IekJFUUF3QTNIektvelBWVGZuckM0YzdaVDAwSVlXVWdrTEk5LTRP?oc=5">Sillverton Industries IPO allotment today: How to check status on BSE, NSE and registrar</a> (The Economic Times, 21 Dec)
+**1. ENGINERSIN** · Engineers India Ltd. · score 88/100
+   Buy above: **₹332.60** (last close ₹325.65)
+   Stop-loss: **₹313.30** (−5.8%)
+   Target 1: ₹371.20 · Target 2: ₹390.50
+   Size: 10 shares ≈ ₹3,326, max loss ≈ ₹193
+   Why: closed at a 20-day high, volume 3.4x average, RSI 63, ADX 23
+   📰 <a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSHJQeVVJZkM0enA4S1ZVNEY4ZEgtNWV1M3JDbU5xWWRBcnVHNHE2QWwzdmhlbFUzM0xFUFkwY19UV016a3BQWW9ZT0NsV3JmaWxwWWZad1NMTXFFZEJ4UDdZQ3Y1QkhoY1F3eWtrdFBIRC1VdHJ4X0hhdG9VdUtPMExYbXYyTG91dEtadW9hVk9zTHRYcWZxYzE0SWZEb0UtUnZzaGw4NmZkZ2FLb3k2dFRqYUJJV1lTYk5YeEkweFI4VDRPb2JPZy1xMGZ5UHdwSEY2Zjl4THE3NE0y0gHiAUFVX3lxTFBSMXluX3RhNkNmdDZqQlByZmdZV1lfM3lCMEtCLThfcndXd1k4WVBxWENpbDJwelloZFE2Y3p1VFVqNE1OTVQ5Y0NoZ3FpQ0V4RHNVUVBVSFN3NjdNWUw3QV9MYnhKcjBVa3FpVmJ1LWU3M3JIUGdobGpBaHpwbkt2MzRmbkJZa1d5ZDhORklFYzhFZ3FLbUFIaWxVWHFvT0l4YkFUbmozQkUwMW1LWlhDSkxCZXNVV2RHVEdwa1dWejl6ODVNc1M2MVFuQndkNjdlMGQxYjQtbnljVHAzWlJ5eFE?oc=5">Stock ideas: Engineers India, NAM-India top bets by Anand James of Geojit</a> (Business Standard, 22 Dec)
+   📰 <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXJfcVBkNFAteXdMb1dhY2txd0RVS29BQ0dsUEtRQXVESnlOdmhTbi01OFlGQk00WE1xQTJENXljOXVHbWZoLVhqS1R4WUxxc3U0Q3J4MEJGVjZVNWRzd2JDXzM1MWtQRDBCOG5pcEtUbE9kQi1PTHZFNFNJQnBDWDFaR3dmcHhsTWZhWjFhMzdLUFZBWm1uWXk4MVBBblpoV2JnX2ZYcms?oc=5">Stocks Radar: Engineers India, GVK Power, PNB Housing, Quess Corp</a> (NDTV Profit, 21 Dec)
 
-**2. HONASA** · Honasa Consumer Ltd. · score 96/100
-   Buy above: **₹582.50** (last close ₹572.30)
-   Stop-loss: **₹551.85** (−5.3%)
-   Target 1: ₹643.80 · Target 2: ₹674.45
-   Size: 6 shares ≈ ₹3,495, max loss ≈ ₹184
-   Why: closed at a 20-day high, volume 2.4x average, RSI 67, ADX 32
-   📰 <a href="https://news.google.com/rss/articles/CBMijwJBVV95cUxPT0xpTzVIQWl1YzJCNXVSSlZ4VE1aZVRXZUJEV3pSa3ZnNlJGNXRHN18yMk9JYmVnVm54bll3YXctaGp0TW5ManFLZDlmZDg1cS0yR0o0d05rd0Zsc2dudmdYa0tKanhIT21LaW9DN1pwam1tMy01X1pfUjhibEtUQ2ZKemhQVnZ5MmRIaXJMeWo3bmd4N2dwLXo1S2dvUnB0Mk5ibWt4QXEydER2VEhwR3dYNmpjOFFKRDFvdFZ0VEtLSnhKMWdqZHU1NnJvdDZtOEd2RU9pdzdjY0w1dE8waWNEdXZyVVJhRTk2d1RCczRpX1FGSEkxNEM5Mjh0TS0wLXUxZkE1VndLQ25oOC1J?oc=5">Best smallcap stocks of 2026! HFCL, Honasa Consumer, and 8 others make the list. Own any?</a> (The Economic Times, 19 Dec)
-   📰 <a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ3ZRUldjQ2pjaGNNY2VjWVN5MGwxTmRtQzNaRFJ3a3hNOEtLeHM5ZFR3WEFMVnpYSXRtYmwtdEFwT0EtbEtyWlNjTldyNnJSYlh3WE5Nc01pY3pOUi1QQXh0c1JlNUN2bmg1b1NpdE41Y1Y0bkVDUndmMTdCYmZJbnJtcw?oc=5">Honasa Consumer Ltd. Share Price Today - Honasa Consumer Ltd. Stock Price Live NSE/BSE</a> (CNBC TV18, 18 Dec)
+**2. BOSCHLTD** · Bosch Ltd. · score 72/100 (news +5)
+   Buy above: **₹59,468.70** (last close ₹56,600.00)
+   Stop-loss: **₹57,336.85** (−3.6%)
+   Target 1: ₹63,732.40 · Target 2: ₹65,864.25
+   Size: skip: 1 share (₹59,469) is more than your ₹5,000 per-stock limit
+   Why: 4.2% below its 20-day high, volume 1.6x average, RSI 62, ADX 47
+   ✅ <a href="https://news.google.com/rss/articles/CBMilAJBVV95cUxONEZlaVc5OEp6Y1pMR09venJ6YWtIVnhGQUxmaDlVd0lMczB3LXRtZVo2UExndE15UUxuaTYtV25LS3FZWi1zM2d3MkwzdVlQYTVHN2dRTk9NZHJCYkdaRjFXOEhIZ2Z1dWFrclpITWllNXEtNW9IS3NycDhkbWx4VFJteE83dXQtYUdKeFEzdlVnNDBMVElxS0cxNkQ0eENkaXdJdWdWdkMzSno3cjE2LUNCWjNsWEFncDFSUmtxMFhEUTlCdUhpVUs0QlNGZXR6VEcyMFk4cGY1RUVBd2JvUVpRYUZIWTR3Wl90OTE1MHljUjE0VmstREFhYTQ2Z1g3cVF3SUhMU21aNVlaZjlqaUprRkfSAZoCQVVfeXFMUDZ5Z2pKZHJGZ3BBeWRGN3JYSEVpWEsxMU80R0hGX3VQbkhWSFFkWUYzT1d1cjF2M2N4eHd2cS02Qm9ZTXJiNU03OEZYM3M4RVAwVXJBeGdHNnBfenZZMmQzSFJLeGxXUEExTzg3aW9NWVV2TEVsX2ZSWERPWi1nRDdVOU5RVEt4bjhDMGZPWE81LXJOT1h0M0wweklnMHZxOVBlcGZqd1UwNHBNYm1uWFNEVllQN0dWVGFYUTg5R1R5ZnVQU1ZITm11RUMzcnBDaWtsYmZYdnJ1dHRmTm16UGMwNlF6M0YtTmFteFhhQjN6UlRsUWpUSFU1VWNhNUpoQWRFMHFhUEJ1ck5TSFBERUJuWHoyMGlFMzJ3?oc=5">Bonus issue plus stock split bonanza! Last day to buy Bosch shares for dual rewards. What this means for i</a> (The Economic Times, 22 Dec)
+   ✅ <a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdURWQXBGeklEMEdrRjhqX2o4dnUwdy1lUzdZamlVbkx2ZVh6NmxDdlp2MVJTdWdFRHV0T1lqcmprYTJvMm9aRFFhM3lENmxxeUphSjVxcEJFZ2szY0xwTEJrallxZUEzcEp5b0lfRlVsNUhwbXBrUTdsMnlXVDNnUG5JSjFwQjNQYUZCZ2Z6VVNjTXRMb1lYRzBic1hIWW00dEFwSFZHOVNacGEtYURrQ0hoTEhPVER2OFJlVkw0TjNUWXQ5dEY3R1NuMFotekRhWkF1cmR2RG9sN3dXMFpKQzFR?oc=5">Bosch bonus and stock split ex date 23 December: 1 share to 20</a> (Business Upturn, 22 Dec)
 
-**3. GROWW** · Billionbrains Garage Ventures Ltd. · score 95/100
-   Buy above: **₹247.50** (last close ₹246.12)
-   Stop-loss: **₹236.25** (−4.5%)
-   Target 1: ₹270.00 · Target 2: ₹281.25
-   Size: 17 shares ≈ ₹4,208, max loss ≈ ₹191
-   Why: closed at a 20-day high, volume 2.0x average, RSI 72, ADX 43
-   📰 <a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxQYnJ6aW9MSUhucjEzWW9kZ0tnaFNHUVdBTWRiUEx0ckE1YWF2ZlBpT3JiVHI0MVluU1E1ZlRrODhzdW9ENENpbHVGMVdMeW93RFF1aGlVOE5sTmlLam9jRmV0YTA2YW1xTmtPeS13aTJ6NnBUZUZuU19aTEtCTWlYOHNDR0RYbFRvQzVZcEpKTjR1QndqaUVYQUE1Q3JTR1NRSXdPSmVOSnBWeHpWemF4ZjRnckhJQ2JpN1B6SEswNA?oc=5">Broad-Based Technical Strength Lifts Billionbrains Garage Ventures Ltd to 52-Week High of Rs 245</a> (MarketsMojo, 18 Dec)
+**3. MAXHEALTH** · Max Healthcare Institute Ltd. · score 68/100
+   Buy above: **₹1,144.30** (last close ₹1,136.50)
+   Stop-loss: **₹1,098.45** (−4.0%)
+   Target 1: ₹1,236.00 · Target 2: ₹1,281.85
+   Size: 4 shares ≈ ₹4,577, max loss ≈ ₹183
+   Why: 0.6% below its 20-day high, volume 0.6x average, RSI 69, ADX 41
+   📰 <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNMTc1b21mY3hvMUVDaUpCQTBuaXZvQ0dtTWRQNWprSVVqUG1EWlB3UHpqRE5JSzhkd1NOamdNM1lPX0ViMjdqM1VEUFNDVjBjV0paeC11cjZNQnNmT3ZFb0Z3TnNUQ3NyV2xpRjFNNnR6QW9TbDJvbWxXbDRnTHdRd1BNOWhiQlQyRndsRVdPcFk?oc=5">Max Healthcare Institute Ltd. Share Price Live Today</a> (CNBC TV18, 21 Dec)
+   📰 <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxONXpPYmRsS3g0VElJY3FJSVhEelVpVzE5M1NFTzFFdGEyVjQ0MmxoTVlGd194VHQwdVF6X19aNXJKaWtNNXV4a1ZjZDBvbG1CYnJaRmFIbXZvUUo5alR4MHljdEFDdnJSeE5ZaF91eWZmdTlwRGNiamxiT19tMzFRZ2RFOTNTbmN6Zm9uOEoxekMzdkU3dkpxbC0yakZtM0k?oc=5">Max Healthcare Institute Share Price Today Near Yearly High</a> (Univest, 21 Dec)
 
-**4. MEDANTA** · Global Health Ltd. · score 94/100
-   Buy above: **₹1,623.25** (last close ₹1,596.20)
-   Stop-loss: **₹1,543.00** (−4.9%)
-   Target 1: ₹1,783.75 · Target 2: ₹1,864.00
-   Size: 2 shares ≈ ₹3,246, max loss ≈ ₹160
-   Why: closed at a 20-day high, volume 3.4x average, RSI 69, ADX 31
-   📰 <a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqUGdiY2IzZXU5bEQybEpHZG1uS1RaM3M4R2xncnhzV3lNYkpqWUJJRWh4NXJ4SEdRSHJROUhDaTdZMEhqdTRVbWN6dXBkTldPSmhVMA?oc=5">L000.MU Interactive Stock Chart | Global Health Clinics Ltd. R Stock - Yahoo Finance</a> (Yahoo! Finance Canada, 20 Dec)
-   📰 <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxOZmxLUWpHSjl5MVBBd1M1RGdEZGdKaDVpVEVWXy1ZYm5HMVJTTHZNVVNPVE9SU1J4a3lrUjdIYlZ3SVNidElkNkg0R09GN2s5WmxvejEtQXFwLU5jeVZJR01wcTdxcjlzZnhZem0zbWRpV1hFV3NIdlo1S3JHbmtrMmZMVnJ2ZTd4ZXBmZmlDOUZ5cnRocENoR0Y1TlctSDNmelVxSTAwY19HdHVzX3RJbA?oc=5">Why Human Rights And Country Leadership Must Shape The Future Of Global Health</a> (Health Policy Watch, 19 Dec)
+**4. CYIENT** · Cyient Ltd. · score 65/100
+   Buy above: **₹1,475.65** (last close ₹1,464.80)
+   Stop-loss: **₹1,398.50** (−5.2%)
+   Target 1: ₹1,629.95 · Target 2: ₹1,707.10
+   Size: 2 shares ≈ ₹2,951, max loss ≈ ₹154
+   Why: 1.3% below its 20-day high, volume 0.4x average, RSI 69, ADX 45
+   📰 <a href="https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWVVhcXlablhSUmN2bHJscGNieHByeURLcmlueldaTE5hQ3BZdllNQkVkaHlUNDlXSEo1RElpclVOdkUzQkhraE40Vy1rTzJjeDZPeW9MSW1JX082YzE5Ylh5TmpuUjEwUmtaUHZIQlRBYjRSUFhLQlZrbUhsczRsUXBnMDNzMDNCc3lXWmMxWDdKVlJ1VHVUbHVXWExlc1NyRW1nVjVEVU9nZEM2RFRCYlpEdXoycDNNM1psWXFOQjJTUktnOWJJUUVtanBuRFVtRWJpTnJDVkdKN2JVbXN0RmJJZEU2MWM3TXlIVNIB8gFBVV95cUxPVmtyTVhHQ0tJNWdYS29zUU9lWHhNMTlrTkxPZk0xNGNpaHI2VUVqdHBjc2IwczlxWGZ0dGtuRkc4SndHR1VGeXdqOEVzTjBrSGs4Zk1JSHNuNVFraHhzN0h6MjlFcWxadzMycXkySWhqbmhiLXp5ZkMwNTRhempoLXZJLTdNTmZOYS1KbXNoMXlLY1RoTDFNeE90VUpNRGdwQmdfMl91Ul9pRFdmam1mQlRMR1lNUnJ3SjlxUWRud05mT2RrajJleWtxanhFZTBtanhSZXp0dmR0R3V4bktVcHpfLWpBTnZEa3psUEVrbUo5UQ?oc=5">TCS, Infosys, HCL Tech, KPIT Tech, TechM, LTM, Cyient: Top IT stocks to buy; check price targets</a> (Business Today, 21 Dec)
+   📰 <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxONFY4UWxMUWtMcmVUMk01RWU5MWhESU9fTGQxY0pzLXNKTk1ySzl1OGxEdEphMnNOeXpnd3hwNUNzQkFSNDJOeWU4cFQyVzZUSFVRcVFSRHF5T1pBT2F2Y3k2WWdVYzdRck1iSmhwcHJiMkVTTXN3T3c4UDY5ajA0aWg0MFdqQWlHbHdxLWtEbnp1Z1dqNWFnY0NjV2V4dG52d2FUaXVYamM?oc=5">Cyient DLM Ltd is Rated Hold by MarketsMOJO</a> (MarketsMojo, 20 Dec)
 
-**5. ACE** · Action Construction Equipment Ltd. · score 94/100
-   Buy above: **₹1,409.85** (last close ₹1,380.90)
-   Stop-loss: **₹1,348.40** (−4.4%)
-   Target 1: ₹1,532.75 · Target 2: ₹1,594.20
-   Size: 3 shares ≈ ₹4,230, max loss ≈ ₹184
-   Why: closed at a 20-day high, volume 2.9x average, RSI 73, ADX 47
+**5. EICHERMOT** · Eicher Motors Ltd. · score 60/100
+   Buy above: **₹8,547.10** (last close ₹8,363.00)
+   Stop-loss: **₹8,280.60** (−3.1%)
+   Target 1: ₹9,080.10 · Target 2: ₹9,346.60
+   Size: skip: 1 share (₹8,547) is more than your ₹5,000 per-stock limit
+   Why: 1.9% below its 20-day high, volume 0.9x average, RSI 63, ADX 44
+   📰 <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pOTR6MUtLaU9iZ3l6QVAxNVpGYUdyaWI5TVFnRGVUQ1V4TVl5VGtsWklwV3JONHFqOW5fMlNsR2pEczQxaGVibnp0Z0xQYk9IeVVwNjBSQkc4YlNieFFLSktoR2Qwb2M?oc=5">Eicher Motors Share Price - Live NSE: EICHERMOT Stock Price & Chart</a> (Upstox, 21 Dec)
+   📰 <a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxQcjF6YThlMFdSMDRTLW1mOXZJa3J6Ulh2aFNtLWlSOFRJdUdoVmZEcjZGSEFkby1QdUt4M2xCMk5ta01TR1JDRkRzbU9VelVaRDl4UTRhYm5leHgtZGlJSHVCQ2NuWUx0SHJUenJjOUk0VXVSQWhwRUtiVW5fZjR2ZE9Fdkh1Vkoya2ZmRWE0eFJOeWRmNElxaW9DcS1zQVZ5eWx1Slc1eWhseXYwdkpXc1JwRUJnU0pKTzBucDhEbWJDZU9PQko3Qy05Ri1pVlk?oc=5">Eicher Motors' Royal Enfield Signs MoU with HPCL to Start Used Oil Recycling Pilot</a> (www.marketscreener.com, 21 Dec)
 
 **━━ Top 10 with buy price up to ₹500 (all NSE stocks) ━━**
-
-**1. RBLBANK** · RBL Bank Limited · score 81/100
-   Buy above: **₹425.35** (last close ₹418.25)
-   Stop-loss: **₹407.20** (−4.3%)
-   Target 1: ₹461.65 · Target 2: ₹479.80
-   Size: 11 shares ≈ ₹4,679, max loss ≈ ₹200
-   Why: 1.8% below its 20-day high, volume 2.2x average, RSI 62, ADX 33
-   📰 <a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxPRVIyR2wwVzJtbGpCOFVldVNtTFA5V2tiTDVRNjhtR1VwcDNaS3BMVkxhRE9yaDVLN1puLURyQVdKeGFtaHVua19UQUlQMVJjU3FFSkR0cnVaYk4xNDQtS2hIR1RXX24wRENyRkVaRmNDQzkwNjRwbXB5ZXJoMU95NnRfWFgxOEJka3BsdjJ5QWN5Q3ZndEhBMlNWWWhuNXFPNHZTSEJlWU5Nc1VPbS1IeVlkd2oxRjhlb0Q1cV85ZmpxdXhIRWc?oc=5">RBL Bank lists pricing supplement for $350M senior notes due 2031</a> (scanx.trade, 20 Dec)
-   📰 <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxOVllzNWNtWHYzNlZXTUE0MXE5X3k4MnlURDg1b1ZqcmoxTzBINHpJSEFQS2ZXM0FrSTBNQzRKRC0tS21ZOHpUaTlzYUdudlFUNDhNOW1Vb19OcXBPdXQ4UFNzSU9LbWhZa0xUSkRzT1Zfd3VhSFc3ZjQxYmpOVFZ6MVBPQ0RscEZzWEZCRnpRSFVjdUQ5cHBxYUlaSndMc1hNV1NqWXo2WjdvUEh3cmp3?oc=5">RBL Bank meets Motilal Oswal MF; no UPSI shared</a> (scanx.trade, 19 Dec)
-
-**2. PARADEEP** · Paradeep Phosphates Limited · score 76/100
-   Buy above: **₹163.85** (last close ₹156.22)
-   Stop-loss: **₹154.40** (−5.8%)
-   Target 1: ₹182.75 · Target 2: ₹192.20
-   Size: 21 shares ≈ ₹3,441, max loss ≈ ₹198
-   Why: 1.1% below its 20-day high, volume 2.9x average, RSI 68, ADX 34
-   📰 <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQOFk0alhWWkg5WjIyT0VPelFYMEFJT004eTNhNS1ONTZ1QWpFVmtSdHZxcWtjS28xZllsaXZtcnhMZVphYmV2cWQzS1Y3VWRmbTZPQU1xZF9JNXF3WE9WOVhLZjEwdWpERzFrU1IzOVk0a3lkeWR1dXZELWZrelNKeUZ2Tkhzal9zUUtuMVdLX1dGaUR6dW1JX1pZV192NnhfVkJNOVZSek9SVW5T?oc=5">Paradeep Phosphates fixes Sept 4 record date for FY26 dividend</a> (scanx.trade, 19 Dec)
-   📰 <a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxQN1dlelh5RktFS2dQREtpYnA2ekNtSzBwRnlLVGRXTTNOTWUwbHBIMHdEdGM3cXFJZ0Z5VHBvOVdzM2stdFJkRXR5RXRaUUlkZzhXWjMweTJnaURuX2o1MG9TR0w3QlZhM0QzRldXcnZNbHhIeG90eV8tYV9xQm9xQnZpa0cza3BFejlobHlvbzVJVXpDS1B3N0hNUW5seEV4Vnd0MDJITXBoUFhuU0twR1VjMDNXMFpQZWEyVzY3WXcxcF9w?oc=5">Paradeep Phosphates fined ₹93.59 crore over urea import classification dispute</a> (scanx.trade, 19 Dec)
-
-**3. ETERNAL** · ETERNAL LIMITED · score 76/100 (news +5)
-   Buy above: **₹414.85** (last close ₹410.25)
-   Stop-loss: **₹399.95** (−3.6%)
-   Target 1: ₹444.65 · Target 2: ₹459.55
-   Size: 12 shares ≈ ₹4,978, max loss ≈ ₹179
-   Why: 0.9% below its 20-day high, volume 1.3x average, RSI 71, ADX 44
-   ✅ <a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdWt0QWNnNU9Nc3BhUXFhS2V0NlpPelBlMUhTRGVsSnJjQ0VfWTB1VUpTMS1fdE5hSmtKOExBeUs0dzZBVkFPdWw4SmlZUW80TTUxMFJ2RE9Kc1R1NTJmT0dLS20wNmhfM1p2TndGTHZiMF9Ob1EyNzZPUUlwNmFKal9UNUl3TlNJMDBWTEQwbTBjM09lX3M0NUVQY0lLbmg4U29SOWE3dXNEdUVRTmo0d2R0bWRPUlVuYU1DZWZmQzl2Zk1vQ211SHowUjNJa2ZtNTVEVF93?oc=5">Weekly Recap: Eternal's target raised to ₹500 and shares forecast to lag market</a> (TradingView, 21 Dec)
-   📰 <a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTbHdZR3Q0SnFYTUtab1FKdVNXcjRnYWtIdC1wZm9NbExQOXpUNXdSNHlBQXYzQ1NlRFVwaE9zbF9mZU44b2U0eUx6Nl81cURhYnQtTQ?oc=5">'He doesn't care': Ridicule as Trump taunts ousted GOP lawmakers with eternal 'graveyard'</a> (Raw Story, 21 Dec)
-
-**4. CGCL** · Capri Global Capital Limited · score 68/100
-   Buy above: **₹262.20** (last close ₹257.74)
-   Stop-loss: **₹249.30** (−4.9%)
-   Target 1: ₹288.00 · Target 2: ₹300.90
-   Size: 15 shares ≈ ₹3,933, max loss ≈ ₹193
-   Why: closed at a 20-day high, volume 1.6x average, RSI 67, ADX 26
-   📰 <a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOVnFTNmpYc1Q2ckx3UnBLdzBxTzg1S1FHT0k4OHRMZXJkWEoxNEtRUjU5UzI5RGxhbHZEbV8xcXp5QUF2SEV5TEh3LTYwamlGeXZ6S2hNUGZSc0FFdllhMWd5Y19oc3ZFTm9LaUtwTDlpV2NPaERvYVZWX3dFWWs1RTJHMklwNHd2ZlU0Ync5YWhHS0tSbWFpeW4zX0R0Y0dRakFGM2dpbFVHQXZyWXR4UXhhT1hzZHhBNFVZNg?oc=5">Capri Global Capital issues postal ballot notice for ₹4,000 crore fund raise</a> (scanx.trade, 19 Dec)
-   📰 <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxQS1VqMm9qMjBiUHhlSy1aWmcweGI2d2M0UDVieVV3bnRDaW9KNEIwblZYR2M2eWNPbTRYY2l3VUhTNk05d3A2UG55djF0cm4wR0h4NVlPd0s2NFlCNW4zQmdfelo0dzRYbXI2dzFMOTFyaFpaSWhFaTdQRVgyRlBNeURkbURHZ0JoV3ZITlF2WFFSR1JldVE?oc=5">Capri Global Capital Secures ₹3,500 Crore Via QIP At ₹220 Per Share</a> (Sahi, 19 Dec)
-
-_Only 4 stock(s) scored 60+ for this list today._
+No stock passed all the rules with a score of 60+ today. No trade is also a decision.
 
 _Rules: buy only if the price trades above 'Buy above' within 3 trading days. Exit at the stop-loss, no exceptions. At Target 1 book half and move the stop to your buy price._
 
-👉 For live updates on a stock, reply e.g. <code>BSE start</code>. Send <code>help</code> for all commands.
+👉 For live updates on a stock, reply e.g. <code>ENGINERSIN start</code>. Send <code>help</code> for all commands.
 
-**Track record**: 82 closed trades, 35 wins, 47 losses, win rate 42.7%, average +0.49% per trade. 34 in trade, 13 waiting for entry.
+**Track record**: 85 closed trades, 35 wins, 50 losses, win rate 41.2%, average +0.33% per trade. 33 in trade, 14 waiting for entry.
 
 ⚠️ Computer-generated signals from price rules, for learning and paper trading. Not investment advice. Past patterns do not guarantee future moves.
