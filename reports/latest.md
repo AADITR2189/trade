@@ -1,98 +1,96 @@
-**📈 NSE swing setups for Wed 30 Dec 2026**
-Prices up to the close of 2026-12-29
-Market: 🟡 **Neutral**. Nifty 50 25,275 (-0.46%), RSI 46
-India VIX: 13.1 (+1.2%), normal
-_Not available today: Google News, NSE filings, NSE results calendar. News checks are incomplete._
+**📈 NSE swing setups for Thu 31 Dec 2026**
+Prices up to the close of 2026-12-30
+Market: 🟡 **Neutral**. Nifty 50 25,079 (-0.78%), RSI 42
+India VIX: 13.4 (+2.2%), normal
+_Not available today: NSE filings, NSE results calendar. News checks are incomplete._
 
 **Updates on earlier picks**
-⌛ BANKBARODA: time limit reached, closed at ₹295.00 (+1.37%)
-↩️ SPAL: fell back to entry after Target 1 (+8.18%)
-🛑 LT: stop-loss hit at ₹4,170.25 (-2.53%)
-🛑 ANANDRATHI: stop-loss hit at ₹2,459.95 (-2.35%)
-🛑 POONAWALLA: stop-loss hit at ₹516.40 (-4.45%)
-🛑 CYIENT: stop-loss hit at ₹1,398.50 (-5.23%)
-⚪ ARFIN: never crossed entry ₹124.20, idea cancelled
-🟢 PHOENIXLTD: entry triggered at ₹2,322.65 (2026-12-28)
-🟢 DIVISLAB: entry triggered at ₹13,066.10 (2026-12-29)
-⚪ URBANCO: never crossed entry ₹208.45, idea cancelled
-🟢 GROWW: entry triggered at ₹243.95 (2026-12-29)
-🟢 SONACOMS: entry triggered at ₹1,010.05 (2026-12-29)
+⌛ MANKIND: time limit reached, closed at ₹2,828.00 (+1.74%)
+🛑 SAMBHV: stop-loss hit at ₹174.85 (-6.20%)
+🏆 SUNPHARMA: Target 2 ₹2,190.90 reached (+7.68%)
+🎯 GLENMARK: Target 1 ₹3,394.55 reached. Book half, move stop to entry.
+🛑 APOLLOHOSP: stop-loss hit at ₹9,393.55 (-2.80%)
+🛑 MARICO: stop-loss hit at ₹934.80 (-2.82%)
+🛑 BSE: stop-loss hit at ₹4,134.25 (-4.76%)
+🛑 LAURUSLABS: stop-loss hit at ₹2,731.75 (-4.68%)
+⚪ NEULANDLAB: never crossed entry ₹24,048.00, idea cancelled
+🟢 AETHER: entry triggered at ₹2,116.55 (2026-12-30)
+⚪ BOSCHLTD: never crossed entry ₹3,141.30, idea cancelled
+🛑 NAVINFLUOR: stop-loss hit at ₹11,588.05 (-4.03%)
+⚪ INDUSINDBK: never crossed entry ₹1,031.75, idea cancelled
+🟢 MEDANTA: entry triggered at ₹1,618.25 (2026-12-30)
+🟢 BIOCON: entry triggered at ₹434.65 (2026-12-30)
 
 _Sizes for capital ₹10,000, risk 2.0% per trade._
 
 **━━ Top 5 at any price (Nifty 500) ━━**
 
-**1. ENDURANCE** · Endurance Technologies Ltd. · score 77/100
-   Buy above: **₹3,096.70** (last close ₹3,070.60)
-   Stop-loss: **₹2,939.20** (−5.1%)
-   Target 1: ₹3,411.70 · Target 2: ₹3,569.20
-   Size: 1 shares ≈ ₹3,097, max loss ≈ ₹158
-   Why: closed at a 20-day high, volume 1.2x average, RSI 69, ADX 37
-   📰 <a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWEJoZ21BNTR2ZUMyS2NydDkxdFhDb3ppcllWbFdfblM0NVBVUVN6b2lRQWo3dE5WMHdBSzltMmx6dTNiSUFSYkxyNG43TkgzOS1Oc2FHZXR6WDhBUHNsdkdCbEs2VGdzcjBiWFJ3Ylg1LWVqbENSMXJsSlZQajdVcG0wb0tFNWFPRUJvdzZmTEc4UVZfeUIxV1U3UXRJNHJHelNUQ29UUTZNdExMaUd6WEtOLVdEUWZWQmdxQkplZi0tZDlOa2pCYUluTE51MHZuV3Z1Qkg5NlA?oc=5">Endurance Technologies Ltd. Hits All-Time High of Rs 3,081 as Momentum Builds Across Timeframes</a> (MarketsMojo, 29 Dec)
-   📰 <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbHlEM293UmQxaUY1dTYxWjdWRlBMc1h4VXhHVVJPRURYNlZjZy10M0JpaHlOOHVTRGRYejlxM0xqcDlycndTT3hERjVULW1ZX19EWDdXMUtWOU9sQTk2bjhIT3F5MXVUUlE1VmlXS1RlRjV5UEhhNUEtS1NpSWd3THFodUoxM0J6ajFRSkVRMGg1TnVRLU55SGE4SEZDWENfQ1QwM0dPb1FGU2VNZ2dES20yYjdXV2pp?oc=5">Broad-Based Technical Strength Lifts Endurance Technologies Ltd. to 52-Week High of Rs 3088</a> (MarketsMojo, 29 Dec)
+**1. SANSERA** · Sansera Engineering Ltd. · score 98/100
+   Buy above: **₹5,622.25** (last close ₹5,511.50)
+   Stop-loss: **₹5,348.95** (−4.9%)
+   Target 1: ₹6,168.85 · Target 2: ₹6,442.15
+   Size: skip: 1 share (₹5,622) is more than your ₹5,000 per-stock limit
+   Why: closed at a 20-day high, volume 6.5x average, RSI 67, ADX 35
+   📰 <a href="https://news.google.com/rss/articles/CBMisgJBVV95cUxPeEFHV0pMWHUxY2NvLU9sR21qVVBrMkRub1BBUTZHSTF3eE03Nk9wMGRtWHR2TXN6MkpVdmhXallFeWtXNFQ1ZFFFUmxWVnZkRHE3cDBUWXFNdnFjVVF0dXlVYy1uZ0o2ZDFFWUdYck1RVFlTNjVxLVJQRGhxSGo2WWlHM1NLb1FweE9TRHNpZGdYSkJZajJsbklXWmZCSHVQeUVvSjNGa1h0Y21DdVJkdWNnTVhjRnNfaGJtNVI2SkJZeXZjdFB3TTg0X3RnV0JSSF9pTURCUFZLNy15bW12UGJLUlc5UWtuRmc3eWh1cjV2akhvSVZ4SXlvRDZfazJJTmlodzg2ZDFFNUpkSnJ1M2dFLUZzUWg0REFzdmF1ZnBjOFJKVUVEMWsydk9OWm85cnc?oc=5">SANSERA ENGINEERING Share Price Today Up 6%</a> (Equitymaster, 30 Dec)
+   📰 <a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsUmtBaHNIRGVtaWdFNF9IZTNHRUtTQ1RXNGNqQjYzYmwxZzM0eDlta0hVTzFrUmFTNGJoTlJSdmtrMTdzRWtEM0lvZHBPbUdoVGZ4NVBubGh3VVgta3c?oc=5">SANSERA ENGINEERING LTD (SANSERA-BL.NS) Stock Price, News, Quote & History</a> (Yahoo! Finance Canada, 30 Dec)
 
-**2. MEDANTA** · Global Health Ltd. · score 65/100
-   Buy above: **₹1,618.25** (last close ₹1,606.40)
-   Stop-loss: **₹1,540.20** (−4.8%)
-   Target 1: ₹1,774.35 · Target 2: ₹1,852.40
-   Size: 2 shares ≈ ₹3,236, max loss ≈ ₹156
-   Why: 0.8% below its 20-day high, volume 0.8x average, RSI 65, ADX 32
-   📰 <a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbm9GOTBINGhLWnBfelExV3JyenBEMVlyMExPWlJyOW5sbzNMcncyYjlPUWhXUE5OUk10bEkweXNVY3Z4dUgxSGVxZWNyS1pEc0pXMzNXblJwTmxkWnpZbl9YalVCSkNlcVF1VFNPSjRVM3ZxS1N1cFBhRk5VeGxUU093R2psOTBuX3RFQ2tCa21KVVE4cjFoQ3FuNTY3V1JfNVJYdFp3dkQ0SkZpcjExX25TWlZJQnhoblU1a19fZVU3Y1NfMWhpMkJSYmF0eElpRUxveGI1Z9IB3AFBVV95cUxNSW5JTFItU1V0a2hHZndmVkJqYm55cFE2U3JSRjVwaHBUZ2IxT3BCRmc4aW1NSnZ5bTdycXRRemFUVUVpdTVqRXhldHZNb1JuYXpjVHVwZ3FzZVh5ckJQTGNhT01SLWxvRmMxeEhjV2FGMTQ0dHQzTEFPV0c2NVpPcDJHN1l5alpnaUg5UVBYRlE1aEtZWWlhaFZPTkhNa1B4ZFBLNHpuR3BldzA5N3E1MktCUUFzYVJVTDhHdktQVjJ0TWg3Yjd5elFBWFd5RWVlSm11ZTFRemZOX3Zf?oc=5">Parl panel seeks global health insurance portability under Heal in India</a> (Business Standard, 29 Dec)
-   📰 <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdlpzQU82VUY1cTdsYVJpdVpoTnlXSDBETERQcmt0YXQ3NENheHVxT0hTekpsbVZMQTlUX0hrSVltR2ZkNHh1SU52MTVXY0twMnNaTUl4OXB1VGpGakZGVkN6cGN2V3A3VlNsdEVBdWN3dzZrTWt6MHhqeUd2MTdWZTJGc2RvcEtObS1tUG9vTGhMazNUZXR5X0ZIN19VYTdMaTlWRGFhTGVPanN4bWY5S29xcEFHWlNs?oc=5">Age-Related Disease Burden Falls, but Global Health Disparities Widen: New Study</a> (Patient Care Online, 29 Dec)
+**2. CPPLUS** · Aditya Infotech Ltd. · score 91/100
+   Buy above: **₹4,858.20** (last close ₹4,720.50)
+   Stop-loss: **₹4,589.20** (−5.5%)
+   Target 1: ₹5,396.20 · Target 2: ₹5,665.20
+   Size: skip: 1 share risks ₹269, more than your ₹200 per-trade risk limit
+   Why: closed at a 20-day high, volume 8.7x average, RSI 66, ADX 26
+   📰 <a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxPVjNmS0xwNGZfYmw4UUtVRUN6Ty1rU1JfcV8xY3RWTl90dlYxaVYxNUVNSGNuNWhVTVdDRWlIc1J4Q0lic25CY1pLcEdwV0NVTjJGRlYzR2c2WW1EaS1ENWZURE9FSloweW5BN1lNbGxJd3kzOWtNOVBVNE04eW4tanNIb3hjM1d5Z2dqV2VWSzBMRl9NLWtCR2IzZnlWUFlhY0NDa0FXcUp1Ml9WRU9uVGtiR3NMRF9NdGJpaXZ3a05iOU5k?oc=5">Aditya Infotech Ltd Surges 7.81% to Day's High of Rs 4840.5 — Outperforms Sector by 10.45 Percentage Points</a> (MarketsMojo, 30 Dec)
+   📰 <a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOUp3dURLOW15QklMSDVRajFmeDBEWmtLdkFhNFd3UmJVejk1NWhMY2J3S0lzdllZTjZuLTFOQkhGZmFfRmIxOHJTcFJNWDR0LW05VjFjZ2dNbko0bFVEU0FlQnl5N3lyM1Z6WGJRclUwR0w3bjYxMi1pTzlMZWpEckNqS0ZJUm9QSVNRbTNlX2NXSk12VmEwTy1pN0N2WlYxN0tjSWNGcUJQaE5jeEp6OE8zOGkxTW9yUW5GUW8xdkRCMndGdjRWa2tOOFBJTnY3LUE5LVJJaw?oc=5">Broad-Based Technical Strength Lifts Aditya Infotech Ltd to 52-Week High of Rs 4700</a> (MarketsMojo, 30 Dec)
 
-**3. IOC** · Indian Oil Corporation Ltd. · score 63/100
-   Buy above: **₹147.90** (last close ₹147.00)
-   Stop-loss: **₹143.90** (−2.7%)
-   Target 1: ₹155.90 · Target 2: ₹159.90
-   Size: 33 shares ≈ ₹4,881, max loss ≈ ₹132
-   Why: 1.8% below its 20-day high, volume 2.3x average, RSI 57, ADX 23
-   📰 <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE5fVG1kdDZ6eWMzaEg2RllsLVh5NXdmWjFOYTF4b1d5R3N2UkZmOFJuejFXWTgxLVp2Sk9HUzFrQ2FBVDBMalVORnBBYTZwcThUWGJtcXZCajlHSnYxZnpoajFZaWRxMXZtWlY4aXhvS1JySTJQRnc?oc=5">Indian Oil's ₹3 Interim Dividend: Dec. 29 Is the Last Day to Buy for Payout</a> (BigGo Finance, 30 Dec)
-   📰 <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPSzU3bU55T3ZQaE5JUVNqZUNTY3FkaElVZTY5elQ3N0lkNFFMaENuWXRhVGluTnlDLUdtbzJKaXc4Y3RoMTN2UzVGOG1zWEFlN1lIbElvN3UzNmx3alZ1ZVhmcmc4ck9GaFhGQ2dKel9KdzVabWhKV1p4RjZkZkwwNU10b29uS0h6bDl3MVVrZ2wwVDdEdlZIMVFJODM2UU1CY3k0XzNMYjJjdjAtZVFleTNVS1BrVVJIZ0c1WVVB0gHGAUFVX3lxTE9mQ1FkTVN1YXlxbXhOZE40cUxJc1JiMG9PbGZuUU4wRHBIQmdMaTNPd2pUN2ZzdkJqS3gyRE5Ec1Y3ZFBlNnVGTDdwMjA4VUYxTVItdFJLakFVOWFxeXNNVlRpWUFXekRRLUw0OE9GX1ozYi02TEdWZnpDdHgxcV9YOTFXMDgxUTNabzh0LTVHSVVvVF8tdmdNVUFrSTdSb0dZWUlGQzdncGVFUXQxNTE4ZmZSbEhEVE80OFZMRXp3SUljV1VNUQ?oc=5">Indian Oil Corporation Dividend Record Date: Last Day To Buy Shares To Qualify</a> (NDTV Profit, 29 Dec)
+**3. BAJFINANCE** · Bajaj Finance Ltd. · score 81/100
+   Buy above: **₹1,117.65** (last close ₹1,115.40)
+   Stop-loss: **₹1,076.15** (−3.7%)
+   Target 1: ₹1,200.65 · Target 2: ₹1,242.15
+   Size: 4 shares ≈ ₹4,471, max loss ≈ ₹166
+   Why: closed at a 20-day high, volume 2.3x average, RSI 59, ADX 22
+   📰 <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxNODU5Y2xkN1gxcTZKUkw3RUVvVzFwQlFXcHBKZmlUa2lSbmpfVnlkc0JEWHZGdWZJX3hYdy1TRllhQXRCdVJBTTctUmYzV1lQRm4wSnEzdUhjbkl5dzRyRGVpRmt5ZlljY05DenZzdnJ3X2d1M2Z6MXZsOTJzVU83cnNn?oc=5">Bajaj Finance Ltd. Share Price Today - Bajaj Finance Ltd. Stock Price Live NSE/BSE</a> (CNBC TV18, 30 Dec)
+   📰 <a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUEstQm5aVUdnUVExQVNmTnhqVDliWDh3S1hmQmZ2N0tUX0NXN05zU2Q4ajczOWt1YWJlNkx5azRHWmJWMkhkRlFMX2NmM3Y1aHRsLS1LbWpIdFZlc2VfV0NGd09Od3JyX0JoMUQ3X09FZ0xXZ1MxOWxwLTJtYkluRURYam5UcU5HWUxrNUNVMFQ1aC1EdkZrb0o1Y0VwNk15NmZhSlFkNWxRclJZYVZfdVNta3p5THBlQm50UDl1Y25OcEJJd1NNRVdJY19aQ1BEMFFXQlk3X3VGVU5XU3ZFOHZn0gHnAUFVX3lxTE5zUEE2eU9qX0NoN1A4SGEwZk81N09WSF9TMzdHTUkyTnp3Mk9EQjJkbHZqWEFIRWFIbVlxeC1xQkF3SExDM29LaTBYX2FQN09HeTAyLVFPalhwbFNrLS1PZjVqbHlYck9uYnRsVFQwMzlnVUdsQkp2UlgtcUlORWlUbjNQdzUwZ3VCdHhMck9lNXZOTV9xM1Z1QVFhVjkwWWxsNy0yQ1M1Z2NWYzl0NF94blVqVEY3VkgzV240T1htOFpzdE15WlA1X1dWQy05RmVweF9WUjkzUlRxMDM4SkM1ZU94eXZCYw?oc=5">Bajaj Finance, Cholamandalam, Shriram Finance remain top NBFC picks amid stock correction</a> (bfsi.economictimes.indiatimes.com, 30 Dec)
 
-**4. EICHERMOT** · Eicher Motors Ltd. · score 62/100
-   Buy above: **₹8,527.05** (last close ₹8,400.00)
-   Stop-loss: **₹8,286.10** (−2.8%)
-   Target 1: ₹9,008.95 · Target 2: ₹9,249.90
-   Size: skip: 1 share (₹8,527) is more than your ₹5,000 per-stock limit
-   Why: 1.5% below its 20-day high, volume 0.7x average, RSI 62, ADX 41
-   📰 <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhSWhtZGlqcEFienFqeDRkbmtMbjJqb29JM3c3RjRxV1FrakR3VE5ucVdVM2dWX2JsVFFUX2E4aFpZZzRzLW53WGVNNkNyTGJCMVIyWjBtTy0?oc=5">EICHERMOT Share Price Today - Eicher Motors on NSE/BSE</a> (scanx.trade, 29 Dec)
-   📰 <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxQVXRQRXhkaHVBSTNBMlJFcjB0cGxEUXFMRjlFV09Benl1QUFDcGhROC04dUZGRXFmZF8xRUctM0tXVkdtaFZ6cnFpZFhaU2FvRGVsZ3dTMzlJYUNQMDVlWThVbW01NWs1QTNkcmwtbzZfZFlLLXhEbldRcExEUU81M0VEa3FVMXNOREVEQ01DcW50WTFodHg5WVNEVUJtdw?oc=5">Bounce Raises $27 Million, Eicher Motors Joins Funding Round</a> (BW Auto World, 29 Dec)
+**4. ITCHOTELS** · ITC Hotels Ltd. · score 78/100
+   Buy above: **₹204.35** (last close ₹199.83)
+   Stop-loss: **₹196.20** (−4.0%)
+   Target 1: ₹220.65 · Target 2: ₹228.80
+   Size: 24 shares ≈ ₹4,904, max loss ≈ ₹196
+   Why: 3.6% below its 20-day high, volume 2.1x average, RSI 60, ADX 46
+   📰 <a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxPNGxHcmRFWkdGZ1AzMDFUWi0xSHhBbk5wanR0TDFWbDVnQzFOOXpnaU5Wa3R3R29IcG9IZllDdFhZX2VTREhxWG0xa2ZSQTZaNnRlZ0NLRHByWW1mSEhpeDFlbFJfdzFCM3YyRG45eThRdHdiVTNlZzBqUjFNSWEzRzhveXpVU2pQNjNUeDJzN3YwcmVUU0RaZWprMkhyRkREUWpmN1V2R0gxOERzcnZ3ZTRMVFJsUDY1TllzX0pFXzNjeEgwMHQxTWI5WdIB0gFBVV95cUxNZjd1MlFwV0RGNUhXZUR1TkQwSkhMNmYtbjd0TlhXc1FrMnhaTDlPekJKOFpPb1NYMTRPQVV4UEgwdnl5WE9DZG5jekQyOWVsXzU2SDlzSFZjbkhnTGFBNDA0QzJTdF84ZVdKS2FyQjV4SkVHM09JcWFtUm9JU3ZwRHFPWnRhTFRWN21ZendkUHdkTXZLTHU3Z2hLOXRuZWdZbS1xMEVzekJnTXJmUEpQdGs1N2F5c1FnRG4yNVRhNTdxejYyM3ZreU9INThhdU1qclE?oc=5">DLF, WeWork to ITC Hotels: Ambit sees up to 44% upside across real estate, hotel picks</a> (The Financial Express, 29 Dec)
+   📰 <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBPYlVzVmE3X0ZYWnVUWHNOdWN0V0V0Y041dTV4aFhiTGFIdzNGbi10NXRVUWItQmRvN0NzblFGSnR5dEx3dGNFQkUyV0d2WXlWNmNCczdJUDFwbldSS3oyZmFPY2JxVFdWTkhuMQ?oc=5">ITC Hotels Signs Welcomhotel Jaipur</a> (https://safariindia.com/, 29 Dec)
 
-**5. SAILIFE** · Sai Life Sciences Ltd. · score 62/100
-   Buy above: **₹2,268.55** (last close ₹2,240.00)
-   Stop-loss: **₹2,161.00** (−4.7%)
-   Target 1: ₹2,483.65 · Target 2: ₹2,591.20
-   Size: 1 shares ≈ ₹2,269, max loss ≈ ₹108
-   Why: 0.8% below its 20-day high, volume 0.7x average, RSI 73, ADX 56
-   📰 <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPaUxLaVRER3Z5QS0waG1vaVNxTHh5ODhuOFh5NTBhcTl5MzY0U1lTRHdaMHhjaFJEMmZXSThpN3NCVDR3UUhfNU5naVJoSWZlak9xNktsZ1U1dkRXRnJDX24tMzJ5NHBWdTRyc2V5WEVvQWo3by12cVQxYnQ5YjZUZmJ0OXVXLV9XbDg1d0ZhRnduc1JEMXYyNjhfUVloOS00TGl2UHh5WS1NSVU0MC1CektR?oc=5">Broad-Based Technical Strength Lifts Sai Life Sciences Ltd to 52-Week High of Rs 2263.1</a> (MarketsMojo, 29 Dec)
-   📰 <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE0yOENnRzBiYUFTbndLZnhwdWZRUEJNejRpclRUdWo4ekhieTd1QnlxYnZfTTFhZm56X3Q5R214NzBFdk55UGRoOEJyMFhBNXpYY2JsNjBRdks2VzJMNlphMTEwTFlGZmZPRGJ1aEhSb2FPcVdnb2x6ajI2aW5IVXc?oc=5">Sai Life Sciences Share Price Today: Price Fall Explained</a> (Univest, 28 Dec)
+**5. NAVINFLUOR** · Navin Fluorine International Ltd. · score 75/100
+   Buy above: **₹11,762.50** (last close ₹11,665.00)
+   Stop-loss: **₹11,288.90** (−4.0%)
+   Target 1: ₹12,709.70 · Target 2: ₹13,183.30
+   Size: skip: 1 share (₹11,762) is more than your ₹5,000 per-stock limit
+   Why: 3.5% below its 20-day high, volume 1.9x average, RSI 61, ADX 51
+   📰 <a href="https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY2hKeHd1R2Nwbkx4SkswUUJ2ZGtJSVhRRlNmQnpTSjRVREloSDU3WGZPSlhGaTh5WHR1SGRoRTRHYzBZQm5vUllsZFZuaDR0UnoxcmZ0OTVDTElmWUFxbG8xT1ZwYVVCWW1tMEoyVXlhMUxHdk5vRkxPWUg4c3BLcFpPNlF6VzJaMlViOXZKZWpTSWFKcjMyTjBjXzQyQlpSeGdyTnJIaTRJbUxuM3ZyQXdOdmJVRUJWREtnSENWQWlRcjA2MEIxQTJGMnAwU05MQnBxY1R4dzJfMzZVVEhxV0I2UFdwRk9Wa1d4UXhvQW5aUQ?oc=5">Navin Fluorine International Limited (NSE:NAVINFLUOR) Receives ₹5.96 Crore GST Demand Order for FY2022-23</a> (Kalkine India, 30 Dec)
 
 **━━ Top 10 with buy price up to ₹500 (all NSE stocks) ━━**
 
-**1. KRISHANA** · Krishana Phoschem Limited · score 93/100
-   Buy above: **₹260.45** (last close ₹258.48)
-   Stop-loss: **₹250.05** (−4.0%)
-   Target 1: ₹281.25 · Target 2: ₹291.65
-   Size: 19 shares ≈ ₹4,949, max loss ≈ ₹198
-   Why: closed at a 20-day high, volume 4.0x average, RSI 69, ADX 32
-   📰 <a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb1RxaEppeHVtMHVkNG9HTVFMbUtmWUsxdkVZTnJYUjZvOXdvNktVYnRSTU15VVJIRExRdnNZX0RXcjZxQUtfYVVRREM1VVF3M25US2ZqdHhzYnNnWk5wWGs1SFFDdlpPX21WYVQ4WnhWU0JsMDJ6djFsWXpsUGdnaS14a3NQVURnRVREeEhJS3pFYkJOVTJXNFhxMEhxSERkQ3piZ0pZb1lOUnNyUWJ3Um1rczdjYjRxNHlURUt4MFFNRUpVR01xcWNQWUJhd0RZQ2c?oc=5">Krishana Phoschem Ltd Surges to All-Time High, Outperforming Sensex by Wide Margin</a> (MarketsMojo, 29 Dec)
-   📰 <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxObVBvMlctTVpWazl6UzRnTnhBeXVrYW1nTWlxVlZzTFpvWGV6T0J4MzNHTVRWTUNsazc3bVlDWW9Yak9vbHk1UVpqSlhpbHRFb3lNbGZ5dWNOS3dqSnBsd3NHQXhrSWg4RjFjOWN6b0RsdEVCSEJHcE51TzlNTGhpNkNBTU5Lc2o4V1VUWm11UkVjRUJsX2hsZjE1dU5JZw?oc=5">Krishana Phoschem Ltd is Rated Hold</a> (MarketsMojo, 29 Dec)
+**1. SHADOWFAX** · Shadowfax Technologies Limited · score 71/100
+   Buy above: **₹337.90** (last close ₹335.10)
+   Stop-loss: **₹319.25** (−5.5%)
+   Target 1: ₹375.20 · Target 2: ₹393.85
+   Size: 10 shares ≈ ₹3,379, max loss ≈ ₹186
+   Why: 1.7% below its 20-day high, volume 1.6x average, RSI 62, ADX 26
 
-**2. BIOCON** · Biocon Limited · score 61/100
-   Buy above: **₹434.65** (last close ₹432.00)
-   Stop-loss: **₹419.45** (−3.5%)
-   Target 1: ₹465.05 · Target 2: ₹480.25
-   Size: 11 shares ≈ ₹4,781, max loss ≈ ₹167
-   Why: 1.2% below its 20-day high, volume 0.6x average, RSI 71, ADX 44
-   📰 <a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxPT2lSQ2ZuY2pNVVhWN1ZTMXpMUkJnTFZhUUVraXZIczM1SG01V09QUkxHdmN2eVVSSms0MmQ3VFNuV0d5b3ktckZ3NEJkZ3BpLVdEMWJYdFI3VElNM1RvamM0TVhKSEpWWG1EOVRWVjVacmtuSnZINTAtRGJhMm4yTm14MER6eUgzYkFvNjA0ZTNqM1F1dmd5UW9TdmFCQWZUbVNlTkpXWXhYYi1TUEw3VklEV2NxSjVjZXRnZ01uTmR2Tks1amRybWVPLXdqci1HakVPUWFBTFVxRl96WEZKedIB6AFBVV95cUxQOVRKY3ZFUzJjZXVsTlhXWXluNERkdXpKbUtvQ2tKS2NWRjdHeGVrRExzMC1lZUNadG95UFV5MWtNOWE3QXZudlhXSTUtMS15Zjl2OE1XSG51M0FBSXV0d1hib2VnalJPVnhOd2VYM2xteEdOWlVXTU5tTDRlZGFCQnZKdXh5bTkya2ZJVU9QMzBGU0lUeTlPSC0ybjZTWE5XMGZNT3g4ek9wNmVEeU80eG05X0o1RnM5SWQtSjZQOXVSUURRQ3dsNHVxT04wUVZpbTZINW8yMTVMY1FnWi1VeDJCMGJuMGdV?oc=5">F&O Trading Gets Costlier: BSE Adds Anand Rathi, Godrej Properties, Biocon Among Others To 15% Margin List</a> (NDTV Profit, 29 Dec)
-   📰 <a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxQTEJHQVhrdVZQQlk0QWh2a0JfY1BuM2Q1S0RQWDhmWC1zS084S2FsSk5aU2lCdThWV0QwQlNYZ1BnakhKRVZtZUVHUWpQVTJmOGd1MjhPeUxwTThWbDB3aDNhSG1vME1ZV2R6RWxkU19faVpGYjhOZ3E3aGkza01PZ2pZTjBtLW9GcURkQkRTQlpNb2pGQWxsZktCOXB0anpWc3Jaa284RkFDU3NWX1o5eTFWNTJyUEpkMTkxdk9Md0hFTkJhWmFDV0ZNaw?oc=5">Biocon Ltd Sees Significant Open Interest Surge Amid Mixed Market Signals</a> (MarketsMojo, 28 Dec)
+**2. BLSE** · BLS E-Services Limited · score 62/100
+   Buy above: **₹182.90** (last close ₹181.09)
+   Stop-loss: **₹170.60** (−6.7%)
+   Target 1: ₹207.50 · Target 2: ₹219.80
+   Size: 16 shares ≈ ₹2,926, max loss ≈ ₹197
+   Why: 8.4% below its 20-day high, volume 1.5x average, RSI 64, ADX 40
 
 _Only 2 stock(s) scored 60+ for this list today._
 
 _Rules: buy only if the price trades above 'Buy above' within 3 trading days. Exit at the stop-loss, no exceptions. At Target 1 book half and move the stop to your buy price._
 
-👉 For live updates on a stock, reply e.g. <code>ENDURANCE start</code>. Send <code>help</code> for all commands.
+👉 For live updates on a stock, reply e.g. <code>SANSERA start</code>. Send <code>help</code> for all commands.
 
-**Track record**: 105 closed trades, 39 wins, 66 losses, win rate 37.1%, average -0.08% per trade. 29 in trade, 13 waiting for entry.
+**Track record**: 113 closed trades, 41 wins, 72 losses, win rate 36.3%, average -0.22% per trade. 24 in trade, 14 waiting for entry.
 
 ⚠️ Computer-generated signals from price rules, for learning and paper trading. Not investment advice. Past patterns do not guarantee future moves.
